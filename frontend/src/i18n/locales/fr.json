@@ -1,29 +1,59 @@
 {
-  "brand": {
-    "name": "Brad Studio",
-    "initial": "BE",
-    "firstName": "Brad",
-    "lastName": "Emery",
-    "fullName": "Brad Emery",
-    "location": "Douala, Cameroun"
+  "meta": {
+    "title": "Brad Emery — Développeur Fullstack · Brad Studio",
+    "description": "Brad Emery est développeur fullstack à Douala, au Cameroun. Il crée de vrais produits pour les fondateurs et les équipes : applications web, systèmes temps réel, automatisation et outils IA."
   },
   "nav": {
-    "home": "Accueil",
+    "home": "Index",
     "about": "À propos",
     "work": "Projets",
-    "mobile": "Mobile",
+    "stack": "Stack",
+    "process": "Méthode",
     "journey": "Parcours",
-    "solutions": "Solutions",
-    "process": "Processus",
-    "services": "Services",
-    "impact": "Impact",
     "contact": "Contact",
+    "menu": "Menu",
     "close": "Fermer",
-    "copyright": "© {{year}} Brad Emery — Douala"
+    "talk": "Parlons-en",
+    "skip": "Aller au contenu",
+    "primary": "Principale",
+    "lang": "Changer de langue",
+    "progress": "Progression de lecture"
+  },
+  "preloader": {
+    "label": "Chargement de Brad Studio"
   },
   "hero": {
-    "welcome": "BRAD STUDIO",
+    "role": "Développeur fullstack",
+    "studio": "studio",
+    "location": "Douala, Cameroun",
+    "available": "Disponible pour freelance & collaboration",
+    "localTime": "Heure locale",
+    "statement": "Je crée de *vrais produits* pour les fondateurs et les équipes — interfaces claires, décisions précises, exécution rapide.",
+    "sub": "Applications web, outils internes, systèmes temps réel et automatisation, livrés proprement du concept au lancement.",
+    "cta": "Voir les projets",
+    "ctaSecondary": "Démarrer un projet",
     "scroll": "Défiler",
+    "portraitAlt": "Portrait en noir et blanc de Brad Emery portant des lunettes transparentes",
+    "figure": "Fig. 00 — Le développeur"
+  },
+  "about": {
+    "label": "À propos",
+    "statement": "Je ne me contente pas de créer des interfaces — je conçois des *systèmes complets* qui font avancer vos opérations.",
+    "lead": "Développeur fullstack spécialisé dans les applications web évolutives, les systèmes d'automatisation et les outils propulsés par l'IA.",
+    "body": "Je conçois et construis des applications qui allient interfaces soignées et backends solides — des tableaux de bord en temps réel à l'automatisation de flux. Chaque projet est une occasion d'apprendre, de s'affiner et de livrer quelque chose d'utile.",
+    "quote": "Je vise à continuer d'apprendre, de collaborer et de livrer des produits numériques qui connectent les gens à la technologie.",
+    "photoAlt": "Brad Emery vu dans un miroir en arche, la main sous le menton, dans un salon de coiffure à Douala",
+    "caption": "Fig. 01 — Autoportrait dans un miroir en arche, Douala.",
+    "details": {
+      "based": "Basé à",
+      "basedValue": "Douala, Cameroun",
+      "experience": "Construit depuis",
+      "experienceValue": "2020 · 5+ ans",
+      "focus": "Spécialité",
+      "focusValue": "Développement fullstack",
+      "email": "Écrire à"
+    },
+    "sectorsLabel": "Conçu pour les opérations en",
     "sectors": [
       "Transport & Logistique",
       "Cliniques & Santé",
@@ -37,373 +67,391 @@
       "Éducation",
       "Immobilier",
       "Opérations B2B"
-    ],
-    "introLabel": "Intro",
-    "introHeadline": "Je suis un",
-    "introHeadlineHighlight": "développeur fullstack",
-    "introHeadlineEnd": "qui crée de",
-    "introHeadlineEndHighlight": "vrais produits",
-    "introHeadlineTail": "pour les fondateurs et les équipes. Je mise sur des interfaces claires, des décisions précises et une exécution rapide.",
-    "introParagraph": "Je transforme des idées en logiciels fonctionnels — applications web, outils internes et automatisation — livrés proprement, du concept au lancement.",
-    "introTags": ["Applications Web", "Automatisation", "Outils IA"],
-    "seeWork": "Voir mes projets",
-    "workLabel": "Travail",
-    "workNumber": "01",
-    "workTitle": "Branding & Produits Numériques",
-    "workDescription": "De la stratégie de marque et de l'identité visuelle aux applications web complètes et aux outils internes — construits autour du fonctionnement réel de votre entreprise.",
-    "workItems": [
-      "Stratégie de marque & message",
-      "Logo & Identité visuelle",
-      "Applications web",
-      "Outils internes & tableaux de bord",
-      "Automatisation de flux",
-      "Intégrations IA"
     ]
   },
-  "about": {
-    "label": "À propos",
-    "number": "02",
-    "title": "Un",
-    "titleHighlight": "développeur fullstack",
-    "titleEnd": "qui construit des logiciels résolvant de",
-    "titleEndHighlight": "vrais problèmes opérationnels.",
-    "positioning": "Développeur fullstack spécialisé dans les applications web évolutives, les systèmes d'automatisation et les outils propulsés par l'IA.",
-    "description": "Je conçois et construis des applications qui allient interfaces soignées et backends solides — des tableaux de bord en temps réel à l'automatisation de flux. Chaque projet est une occasion d'apprendre, de s'affiner et de livrer quelque chose d'utile.",
-    "positioning2": "Je ne me contente pas de créer des interfaces — je conçois des systèmes complets qui font avancer vos opérations.",
-    "details": {
-      "label": "Détails",
-      "email": "Email",
-      "location": "Localisation",
-      "experience": "Expérience",
-      "focus": "Spécialisation",
-      "emailValue": "emerybrad4@gmail.com",
-      "locationValue": "Douala, Cameroun",
-      "experienceValue": "5+ ans",
-      "focusValue": "Développement Fullstack"
-    },
-    "skills": [
-      "HTML5 / CSS3",
-      "JavaScript (ES6+)",
-      "React & Vite",
-      "Bootstrap 5",
-      "Framer Motion",
-      "Node.js",
-      "Python",
-      "API REST",
-      "Git"
-    ],
-    "quote": "Je vise à continuer d'apprendre, de collaborer et de livrer des produits numériques qui connectent les gens à la technologie."
-  },
-  "solutions": {
-    "label": "Solutions",
-    "number": "03",
-    "title": "Ce que je",
-    "titleHighlight": "Construis",
+  "capabilities": {
+    "label": "Ce que je construis",
+    "title": "Six types de *systèmes*.",
+    "intro": "Chacun est conçu autour du fonctionnement réel de l'entreprise — du lancement à la croissance.",
     "items": [
       {
-        "title": "Applications Web",
-        "description": "Tableaux de bord personnalisés, panneaux d'administration et plateformes SaaS",
-        "items": ["Tableaux de bord personnalisés", "Panneaux d'administration", "Plateformes SaaS"]
+        "title": "Applications web",
+        "description": "Tableaux de bord, panneaux d'administration et plateformes SaaS.",
+        "items": [
+          "Tableaux de bord personnalisés",
+          "Panneaux d'administration",
+          "Plateformes SaaS"
+        ]
       },
       {
-        "title": "Automatisation d'Entreprise",
-        "description": "Systèmes d'automatisation des tâches et intégration de flux de travail",
-        "items": ["Automatisation des tâches", "Automatisation de flux (n8n, API)", "Intégrations IA"]
+        "title": "Systèmes temps réel",
+        "description": "Tableaux de bord en direct, files d'attente et surveillance.",
+        "items": [
+          "Files d'attente (TicketFlow)",
+          "Tableaux de bord en direct",
+          "Systèmes de surveillance"
+        ]
       },
       {
-        "title": "Systèmes en Temps Réel",
-        "description": "Tableaux de bord en direct et systèmes de surveillance",
-        "items": ["Systèmes de files d'attente (TicketFlow)", "Tableaux de bord en direct", "Systèmes de surveillance"]
+        "title": "Automatisation",
+        "description": "Automatisation des tâches et intégration des flux de travail.",
+        "items": [
+          "Automatisation des tâches",
+          "Flux automatisés (n8n, API)",
+          "Automatisations WhatsApp"
+        ]
       },
       {
-        "title": "Outils Propulsés par l'IA",
-        "description": "Chatbots et systèmes de génération de contenu",
-        "items": ["Chatbots", "Génération de contenu", "Assistants intelligents"]
+        "title": "Outils IA",
+        "description": "Chatbots, génération de contenu et assistants intelligents.",
+        "items": [
+          "Chatbots",
+          "Génération de contenu",
+          "Assistants intelligents"
+        ]
       },
       {
-        "title": "Applications Desktop & Hybrides",
-        "description": "Logiciels et outils internes pour entreprises",
-        "items": ["Outils WinForms", "Logiciels internes d'entreprise"]
+        "title": "Applications mobiles",
+        "description": "Applications multiplateformes au rendu natif sur iOS et Android.",
+        "items": [
+          "React Native",
+          "Expo",
+          "PWA",
+          "Mode hors-ligne"
+        ]
+      },
+      {
+        "title": "Outils internes & desktop",
+        "description": "Des logiciels internes pensés pour ceux qui font tourner les opérations.",
+        "items": [
+          "Outils WinForms",
+          "Logiciels internes d'entreprise",
+          "Rapports & exports"
+        ]
       }
     ]
   },
+  "work": {
+    "label": "Projets choisis",
+    "title": "Projets",
+    "titleEm": "choisis",
+    "intro": "Chaque projet est un vrai problème résolu avec du code propre, un design réfléchi et une attention particulière à l'utilisateur final.",
+    "count": "{{shown}} à la une · {{total}} au total",
+    "read": "Lire l'étude de cas",
+    "open": "Ouvrir",
+    "role": "Rôle",
+    "stack": "Stack",
+    "category": "Type",
+    "year": "Année",
+    "client": "Pour",
+    "indexTitle": "Index",
+    "indexIntro": "D'autres systèmes — automatisations, logiciels desktop et outils IA.",
+    "artLabel": "Illustration de {{title}}"
+  },
+  "projects": {
+    "vendeo": {
+      "title": "Vendeo",
+      "subtitle": "Plateforme e-commerce multi-vendeurs",
+      "category": "Plateforme e-commerce",
+      "role": "Développeur Fullstack",
+      "summary": "Chaque commerçant gère sa boutique en ligne, son stock, ses ventes au comptoir et son marketing depuis un seul panneau.",
+      "features": [
+        "Tableau de bord des ventes et statistiques",
+        "Commandes, stock et clients",
+        "Vente en boutique, au comptoir",
+        "Boutique en ligne installable comme une application",
+        "Plusieurs boutiques pour un même propriétaire"
+      ]
+    },
+    "delivery-platform": {
+      "title": "Plateforme de livraison",
+      "subtitle": "Système en marque blanche pour agences de livraison",
+      "category": "SaaS, en développement",
+      "role": "Conception produit et développement",
+      "summary": "Un système que chaque agence de livraison utilise sous son propre nom : commandes, livreurs, suivi en direct, caisse et marchands.",
+      "problem": "Les agences de livraison locales tournent avec un cahier, des appels et des discussions WhatsApp. Personne ne peut dire tout de suite où se trouve une commande, un livreur ou l'argent.",
+      "approach": "Un seul code pour toutes les agences. Le nom, les zones, les prix et les services sont des réglages, jamais des versions séparées du code.",
+      "decisions": [
+        "Coller un message WhatsApp suffit pour créer une commande",
+        "L'application livreur continue de fonctionner avec un réseau faible et se synchronise plus tard",
+        "Chaque statut, changement de prix et mouvement d'argent indique qui, quand et pourquoi"
+      ],
+      "features": [
+        "Prise et répartition des commandes",
+        "Application mobile livreur",
+        "Lien de suivi public",
+        "Preuve de livraison par code",
+        "Caisse et comptes marchands"
+      ]
+    },
+    "logis-dherguine": {
+      "title": "Logis D'Herguine",
+      "subtitle": "Réservation de logements meublés à Yaoundé",
+      "category": "Plateforme de réservation",
+      "role": "Développeur Fullstack",
+      "summary": "Les voyageurs choisissent leurs dates, découvrent les appartements et les espaces événementiels, puis réservent en ligne. Les hôtes gèrent tout depuis leur panneau.",
+      "features": [
+        "Recherche par dates et voyageurs",
+        "Appartements, piscine et espaces événementiels",
+        "Galerie photo et vidéo",
+        "Panneau hôte avec calendrier et tarifs"
+      ]
+    },
+    "nems-service": {
+      "title": "Nem's Service",
+      "subtitle": "Catalogue d'une société d'impression et de design",
+      "category": "Catalogue et panneau d'administration",
+      "role": "Développeur Fullstack",
+      "summary": "Les clients parcourent les produits imprimés et les coffrets, puis demandent un devis sur WhatsApp. L'équipe met le catalogue à jour depuis un téléphone.",
+      "features": [
+        "Catalogue avec recherche",
+        "Coffrets et catégories",
+        "Demandes de devis sur WhatsApp",
+        "Panneau d'administration pensé pour le mobile"
+      ]
+    },
+    "neanx": {
+      "title": "neanx",
+      "subtitle": "Site d'un studio logiciel",
+      "category": "Site d'entreprise",
+      "role": "Développeur Web",
+      "summary": "Le site de neanx, un studio qui crée des sites web, des logiciels d'entreprise et des automatisations. Il existe en français et en anglais.",
+      "features": [
+        "Services, secteurs et projets",
+        "Français et anglais",
+        "Contact direct sur WhatsApp"
+      ]
+    },
+    "byn-delivery": {
+      "title": "BYN Delivery",
+      "subtitle": "Site d'une société de livraison à Douala",
+      "category": "Site d'entreprise",
+      "role": "Développeur Web",
+      "summary": "Les commerçants de Douala comprennent la collecte, le stockage et la livraison, recherchent un colis et envoient leur demande sur WhatsApp.",
+      "features": [
+        "Les étapes de livraison expliquées",
+        "Recherche de colis",
+        "Demandes sur WhatsApp",
+        "Animation au défilement"
+      ]
+    },
+    "mangwa-service": {
+      "title": "Mangwa Service",
+      "subtitle": "Site de fret, de la Chine à la Côte d'Ivoire",
+      "category": "Site logistique",
+      "role": "Développeur Web",
+      "summary": "Les importateurs estiment leur fret aérien ou maritime, comparent les tarifs et suivent un colis avant de contacter l'entreprise.",
+      "features": [
+        "Calculateur de fret",
+        "Recherche de colis et de conteneurs",
+        "Tarifs aérien, groupage et conteneur complet",
+        "Devis sur WhatsApp"
+      ]
+    },
+    "eluvin": {
+      "title": "Eluvin",
+      "subtitle": "Liste d'attente d'un produit de support IA",
+      "category": "Page de lancement",
+      "role": "Développeur Web",
+      "summary": "Une page pour un produit qui répond aux questions des clients sur WhatsApp et Telegram grâce à l'IA. Les visiteurs laissent un e-mail pour un accès anticipé.",
+      "features": [
+        "Inscription à l'accès anticipé",
+        "Un message, une action"
+      ]
+    },
+    "ticketflow": {
+      "title": "TicketFlow",
+      "subtitle": "Gestion de file d'attente",
+      "category": "Système temps réel",
+      "summary": "Gestion de file d'attente d'entreprise avec génération de tickets, tableau de bord du personnel et écrans d'affichage en temps réel.",
+      "role": "Développeur Fullstack",
+      "features": [
+        "Génération de tickets",
+        "Tableau de bord du personnel",
+        "Écrans d'affichage temps réel"
+      ]
+    },
+    "web-radio": {
+      "title": "Web Radio",
+      "subtitle": "Plateforme de diffusion",
+      "category": "Média & streaming",
+      "summary": "Plateforme de radio web avec streaming en direct, gestion de playlists et diffusion audio en temps réel.",
+      "role": "Développeur Frontend",
+      "context": "Réalisé en tant que développeur frontend chez MNLV Media en 2025, pour les médias de diffusion.",
+      "features": [
+        "Streaming en direct",
+        "Gestion de playlists",
+        "Diffusion audio temps réel"
+      ]
+    },
+    "school-management": {
+      "title": "Gestion Scolaire",
+      "subtitle": "Plateforme d'administration",
+      "category": "Plateforme web",
+      "summary": "Plateforme complète pour gérer les étudiants, enseignants, classes et emplois du temps.",
+      "role": "Développeur Fullstack",
+      "features": [
+        "Étudiants",
+        "Enseignants",
+        "Classes",
+        "Emplois du temps"
+      ]
+    },
+    "online-exam": {
+      "title": "Examens en Ligne",
+      "subtitle": "Plateforme d'évaluation",
+      "category": "Plateforme web",
+      "summary": "Système d'examen en ligne sécurisé avec chronomètre, notation et logique anti-triche.",
+      "role": "Développeur Fullstack",
+      "features": [
+        "Chronomètre",
+        "Notation",
+        "Logique anti-triche"
+      ]
+    },
+    "voice-agent": {
+      "title": "Agent Vocal",
+      "subtitle": "Automatisation desktop",
+      "category": "Automatisation",
+      "summary": "Assistant vocal Python qui exécute des commandes système et automatise les tâches de bureau.",
+      "role": "Développeur Solo",
+      "features": [
+        "Reconnaissance vocale",
+        "Commandes système",
+        "Automatisation de tâches"
+      ]
+    },
+    "ai-slides": {
+      "title": "AI Slides",
+      "subtitle": "Générateur PowerPoint",
+      "category": "Outil IA",
+      "summary": "Système automatisé qui transforme des documents en diapositives de présentation structurées.",
+      "role": "Développeur Solo",
+      "features": [
+        "Document en entrée",
+        "Diapositives structurées par l'IA",
+        "Présentation en sortie"
+      ]
+    },
+    "drive-automation": {
+      "title": "Rapports Drive",
+      "subtitle": "Automatisation Google Drive",
+      "category": "Automatisation",
+      "summary": "Flux qui surveille le stockage cloud et génère automatiquement des sorties formatées à partir des fichiers téléchargés.",
+      "role": "Développeur Solo",
+      "features": [
+        "Surveillance du stockage cloud",
+        "Sorties formatées automatiques"
+      ]
+    },
+    "inventory": {
+      "title": "Inventaire",
+      "subtitle": "Gestion de stock desktop",
+      "category": "Application desktop",
+      "summary": "Application de bureau pour suivre les niveaux de stock, les commandes et les informations fournisseurs.",
+      "role": "Développeur Solo",
+      "features": [
+        "Niveaux de stock",
+        "Commandes",
+        "Fiches fournisseurs"
+      ]
+    },
+    "support-chatbot": {
+      "title": "Chatbot Support",
+      "subtitle": "IA de support client",
+      "category": "Outil IA",
+      "summary": "Chatbot alimenté par l'IA pour gérer les demandes clients courantes et les tickets de support.",
+      "role": "Développeur Solo",
+      "features": [
+        "Demandes courantes",
+        "Tickets de support"
+      ]
+    },
+    "workflow-tool": {
+      "title": "Outil de Flux",
+      "subtitle": "Constructeur d'automatisations",
+      "category": "Automatisation",
+      "summary": "Constructeur de flux personnalisé pour automatiser les tâches commerciales répétitives.",
+      "role": "Développeur Solo",
+      "features": [
+        "Constructeur de flux",
+        "Automatisation des tâches répétitives"
+      ]
+    }
+  },
+  "universe": {
+    "label": "Univers technique",
+    "title": "Un esprit produit,",
+    "titleEm": "six disciplines.",
+    "intro": "Choisissez une discipline pour voir les outils que j'y utilise — et les projets qui le prouvent.",
+    "center": "Ingénierie produit",
+    "centerDesc": "Architecture, UI/UX et conception de systèmes relient tout le reste.",
+    "evidence": "Prouvé dans",
+    "noEvidence": "Fait partie de mon quotidien ; pas encore d'étude de cas.",
+    "tools": "{{count}} outils",
+    "clusters": {
+      "frontend": {
+        "name": "Frontend",
+        "desc": "Des interfaces claires, rapides et agréables à utiliser."
+      },
+      "backend": {
+        "name": "Backend & données",
+        "desc": "API, services temps réel et bases de données."
+      },
+      "automation": {
+        "name": "Automatisation",
+        "desc": "Éliminer le travail répétitif entre équipes et outils."
+      },
+      "ai": {
+        "name": "Ingénierie IA",
+        "desc": "Des fonctionnalités LLM qui résolvent un vrai problème opérationnel."
+      },
+      "infra": {
+        "name": "Infra & livraison",
+        "desc": "Serveurs, conteneurs et pipelines qui gardent les produits en ligne."
+      },
+      "mobile": {
+        "name": "Mobile & desktop",
+        "desc": "Applications mobiles, hors-ligne et postes de travail internes."
+      }
+    }
+  },
   "process": {
-    "label": "Processus",
-    "number": "04",
-    "title": "Comment je",
-    "titleHighlight": "Travaille",
+    "label": "Ma méthode",
+    "title": "Du problème",
+    "titleEm": "à la production.",
+    "intro": "Cinq étapes, répétées par petits incréments fonctionnels.",
+    "drag": "Continuez à défiler",
     "steps": [
       {
-        "number": "01",
         "title": "Comprendre le problème",
         "description": "J'analyse vos défis et vos objectifs avant d'écrire la moindre ligne de code."
       },
       {
-        "number": "02",
         "title": "Concevoir la solution",
         "description": "Une feuille de route claire et une architecture technique compréhensibles par tous."
       },
       {
-        "number": "03",
         "title": "Construire vite et proprement",
         "description": "Bonnes pratiques modernes et code propre, livré par incréments fonctionnels."
       },
       {
-        "number": "04",
         "title": "Tester et optimiser",
         "description": "Qualité, performance et fiabilité vérifiées avant le lancement."
       },
       {
-        "number": "05",
         "title": "Déployer et accompagner",
-        "description": "Lancement en douceur et support continu après la mise en production."
-      }
-    ]
-  },
-  "services": {
-    "label": "Services",
-    "number": "05",
-    "title": "Services que je",
-    "titleHighlight": "Propose",
-    "whatsappCta": "Discuter sur WhatsApp",
-    "priceLabel": "Devis sur mesure",
-    "discussPlan": "Discuter de cette offre",
-    "solutionsLabel": "Solutions",
-    "solutionsTitle": "Des solutions",
-    "solutionsTitleHighlight": "sur mesure",
-    "solutionsSubtitle": "Chaque solution est conçue autour du fonctionnement réel de votre entreprise — du lancement à la croissance.",
-    "items": [
-      {
-        "title": "Développement Web Fullstack",
-        "description": "Applications web complètes, du concept au déploiement, adaptées à votre entreprise."
-      },
-      {
-        "title": "Systèmes d'Automatisation",
-        "description": "Rationalisez les tâches répétitives et les flux pour gagner du temps et réduire les erreurs."
-      },
-      {
-        "title": "Développement et Intégration d'API",
-        "description": "Connectez vos systèmes avec des API robustes et des intégrations tierces."
-      },
-      {
-        "title": "Design UI/UX",
-        "description": "Des interfaces intuitives que les utilisateurs prennent plaisir à utiliser."
-      },
-      {
-        "title": "Architecture de Systèmes",
-        "description": "Des systèmes évolutifs et maintenables qui grandissent avec votre entreprise."
-      },
-      {
-        "title": "Conseil Technique",
-        "description": "Un accompagnement sur les choix technologiques et la stratégie digitale."
+        "description": "Un lancement en douceur et un support continu après la mise en production."
       }
     ],
-    "plans": [
-      {
-        "name": "Systèmes E-commerce",
-        "tag": "Construire & évoluer",
-        "highlight": "Le plus demandé",
-        "description": "Boutiques en ligne, flux produits, logique de paiement, synchronisation stock et suivi des ventes.",
-        "features": ["Shopify / storefront sur mesure", "Configuration paiements", "Automatisation stock", "Funnels marketing"]
-      },
-      {
-        "name": "Applications Mobiles",
-        "tag": "Lancement rapide",
-        "highlight": "MVP prêt",
-        "description": "Expériences mobiles au rendu natif pour les entreprises de services, outils internes et portails clients.",
-        "features": ["MVP iOS / Android", "Connexion & tableau de bord", "Notifications push", "Maintenance appli"]
-      },
-      {
-        "name": "Automatisation",
-        "tag": "Gain opérationnel",
-        "highlight": "Axé ROI",
-        "description": "Utilisez n8n, webhooks et intégrations pour éliminer le travail répétitif entre équipes et outils.",
-        "features": ["Workflows n8n", "Sync CRM + ERP", "Automatisations WhatsApp", "Routage des tâches"]
-      },
-      {
-        "name": "ERP & Outils Internes",
-        "tag": "Maîtrisez vos opérations",
-        "highlight": "Logique métier",
-        "description": "Tableaux de bord, outils d'administration, rapports et systèmes opérationnels construits autour de votre flux.",
-        "features": ["Tableaux de bord internes", "Accès par rôle", "Rapports & exports", "Alertes & notifications"]
-      },
-      {
-        "name": "Maintenance",
-        "tag": "Toujours en ligne",
-        "highlight": "Disponibilité",
-        "description": "Support, surveillance, correctifs de déploiement, mises à jour et optimisation de la performance.",
-        "features": ["Correction de bugs", "Surveillance hébergement", "Déploiements", "Mises à jour sécurité"]
-      },
-      {
-        "name": "IA & Idées de Process",
-        "tag": "Nouveaux revenus",
-        "highlight": "Idée à produit",
-        "description": "Validation de concept, flux intelligents et prototypes rapides pour les idées qui ont besoin d'une feuille de route technique claire.",
-        "features": ["Sprint de découverte", "Design de prototype", "Plan d'architecture", "Automatisation croissance"]
-      }
-    ]
+    "end": "Puis la boucle recommence, avec le problème suivant."
   },
-  "projects": {
-    "label": "Projets",
-    "number": "03",
-    "title": "Projets",
-    "titleHighlight": "Sélectionnés",
-    "subtitle": "qui démontrent",
-    "subtitleHighlight": "la résolution de problèmes réels.",
-    "description": "Chaque projet est un vrai problème résolu avec du code propre, un design réfléchi et une attention particulière à l'utilisateur final.",
-    "viewProject": "Voir le projet",
-    "roleLabel": "Rôle",
-    "stackLabel": "Stack",
-    "items": [
-      {
-        "id": 1,
-        "title": "Système de File d'Attente TicketFlow",
-        "summary": "Gestion de file d'attente d'entreprise avec génération de tickets, tableau de bord du personnel et écrans d'affichage en temps réel.",
-        "role": "Développeur Fullstack",
-        "path": "/src/assets/ticketflow.png",
-        "tech": ["React", "Node.js", "WebSocket", "MySQL"],
-        "liveLink": "TODO : ajouter l'URL en ligne"
-      },
-      {
-        "id": 2,
-        "title": "Système de Gestion Scolaire",
-        "summary": "Plateforme complète pour gérer les étudiants, enseignants, classes et emplois du temps.",
-        "role": "Développeur Fullstack",
-        "path": "/src/assets/school.png",
-        "tech": ["React", "PHP", "MySQL"],
-        "liveLink": "TODO : ajouter l'URL en ligne"
-      },
-      {
-        "id": 3,
-        "title": "Plateforme d'Examens en Ligne",
-        "summary": "Système d'examen en ligne sécurisé avec chronomètre, notation et logique anti-triche.",
-        "role": "Développeur Fullstack",
-        "path": "/src/assets/school.png",
-        "tech": ["React", "Node.js", "MongoDB"],
-        "liveLink": "TODO : ajouter l'URL en ligne"
-      },
-      {
-        "id": 4,
-        "title": "Agent d'Automatisation Vocal",
-        "summary": "Assistant vocal Python qui exécute des commandes système et automatise les tâches de bureau.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "SpeechRecognition", "OS"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 5,
-        "title": "Générateur de PowerPoint IA",
-        "summary": "Système automatisé qui transforme des documents en diapositives de présentation structurées.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "IA", "API"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 6,
-        "title": "Automatisation Google Drive",
-        "summary": "Flux qui surveille le stockage cloud et génère automatiquement des sorties formatées à partir des fichiers téléchargés.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/python.png",
-        "tech": ["Node.js", "Google API"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 7,
-        "title": "Système de Gestion d'Inventaire",
-        "summary": "Application de bureau pour suivre les niveaux de stock, les commandes et les informations fournisseurs.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/ticketflow.png",
-        "tech": ["C#", "WinForms", "SQLite"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 8,
-        "title": "Chatbot de Support Client",
-        "summary": "Chatbot alimenté par l'IA pour gérer les demandes clients courantes et les tickets de support.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "NLP", "API"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 9,
-        "title": "Outil d'Automatisation de Tâches",
-        "summary": "Constructeur de flux personnalisé pour automatiser les tâches commerciales répétitives.",
-        "role": "Développeur Solo",
-        "path": "/src/assets/python.png",
-        "tech": ["Node.js", "Automatisation"],
-        "liveLink": "TODO : ajouter l'URL en ligne ou le code source"
-      },
-      {
-        "id": 10,
-        "title": "Solution Web Radio",
-        "summary": "Plateforme de radio web avec streaming en direct, gestion de playlists et diffusion audio en temps réel.",
-        "role": "Développeur Frontend",
-        "path": "/src/assets/lastest_project.PNG",
-        "tech": ["React", "Node.js", "WebSocket"],
-        "liveLink": "TODO : ajouter l'URL en ligne"
-      }
-    ]
-  },
-  "useCases": {
-    "label": "Impact",
-    "number": "06",
-    "title": "Ce que je peux vous aider à",
-    "titleHighlight": "atteindre",
-    "items": [
-      "Réduire le travail manuel par l'automatisation",
-      "Construire des outils internes pour votre équipe",
-      "Lancer votre produit SaaS",
-      "Numériser vos opérations commerciales",
-      "Améliorer l'expérience client"
-    ],
-    "cta": "Je travaille avec des entreprises de toutes tailles pour transformer des idées en logiciels fonctionnels qui génèrent de vrais résultats."
-  },
-  "mobileApp": {
-    "label": "Mobile",
-    "number": "04",
-    "title": "Des applications mobiles",
-    "titleHighlight": "au rendu natif",
-    "description": "Je conçois des expériences mobiles multiplateformes au rendu natif sur iOS et Android — du MVP à l'application de production que vos utilisateurs apprécient réellement.",
-    "stackLabel": "Stack Mobile",
-    "capabilities": ["React Native", "Expo", "PWA", "iOS", "Android", "Notifications Push", "Mode Hors-Ligne", "Déploiement App Store"],
-    "features": [
-      {
-        "title": "MVP multiplateformes",
-        "description": "Livrez sur iOS et Android depuis une seule base de code, rapidement."
-      },
-      {
-        "title": "Authentification utilisateur",
-        "description": "Flux de connexion sécurisés, tableaux de bord et accès par rôle."
-      },
-      {
-        "title": "Fonctionnalités temps réel",
-        "description": "Synchronisation de données en direct, chat et notifications instantanées."
-      },
-      {
-        "title": "Mode hors-ligne d'abord",
-        "description": "Des applications qui fonctionnent sans connexion et se synchronisent au retour en ligne."
-      },
-      {
-        "title": "Performance native",
-        "description": "Animations fluides à 60 ips et gestes natifs sur tous les appareils."
-      },
-      {
-        "title": "Déploiement sur les stores",
-        "description": "Soumission et maintenance complètes sur l'App Store et Google Play."
-      }
-    ],
-    "cta": "Discuter d'un projet mobile"
-  },
-  "roadmap": {
+  "journey": {
     "label": "Parcours",
-    "title": "Le",
-    "titleHighlight": "Chemin",
-    "titleEnd": "Parcouru",
-    "education": "Éducation & Apprentissage",
-    "experience": "Expérience Professionnelle",
+    "title": "Le chemin",
+    "titleEm": "parcouru.",
+    "education": "Éducation & apprentissage",
+    "experience": "Expérience professionnelle",
     "continued": "À suivre",
     "milestones": [
       {
@@ -413,184 +461,196 @@
       },
       {
         "year": "2021",
-        "title": "Sixième Inférieure",
+        "title": "Lower Sixth",
         "description": "Exploration de C# et Unity, création de jeux qui ont renforcé ma logique. Apprentissage des bases SQL et de l'écosystème tech."
       },
       {
         "year": "2022",
-        "title": "Sixième Supérieure",
+        "title": "Upper Sixth",
         "description": "Approfondissement de C# et Unity avec des projets structurés. Amélioration du SQL pour les applications orientées données et la conception de systèmes."
       },
       {
         "year": "2023",
-        "title": "Première Année Université",
+        "title": "Première année d'université",
         "description": "Concentration sur le backend avec PHP et MySQL. Création d'API, exploration de .NET avec WinForms et SQLite, livraison de projets full-stack."
       },
       {
         "year": "2024",
-        "title": "Projets & Collaboration",
+        "title": "Projets & collaboration",
         "description": "Travail sur plusieurs projets avec Git/GitHub. Construction de projets React + PHP avec des API personnalisées, acquérant une solide expérience full-stack."
       },
       {
         "year": "2025",
-        "title": "Deuxième Année Université",
+        "title": "Deuxième année d'université",
         "description": "Études avancées en ingénierie logicielle. Construction de solutions web professionnelles et expansion de l'expertise en architectures frontend modernes."
       }
     ],
     "experiences": [
       {
         "year": "2023",
-        "title": "Stage Professionnel – Chiala IT",
+        "title": "Stage professionnel",
+        "org": "Chiala IT",
         "description": "Support informatique et maintenance d'infrastructure. Gestion des systèmes de documentation, diagnostics matériels et résolution de problèmes techniques pour la continuité opérationnelle."
       },
       {
         "year": "2024",
-        "title": "Stage – PEFSCOM SARL",
+        "title": "Stage",
+        "org": "PEFSCOM SARL",
         "description": "Développement web full-stack, applications desktop, gestion de bases de données et réseaux. Renforcement de la polyvalence technique en cadre professionnel."
       },
       {
         "year": "2025",
-        "title": "Développeur Frontend – MNLV Media",
+        "title": "Développeur Frontend",
+        "org": "MNLV Media",
         "description": "Construction d'une Solution Web Radio avec streaming en direct, gestion de playlists et systèmes de diffusion audio en temps réel pour médias de broadcast."
       }
     ]
   },
-  "skills": {
-    "label": "Compétences",
-    "headline": "Systèmes, automatisations et",
-    "headlineHighlight": "flux de déploiement",
-    "available": "DISPONIBLE POUR PROJETS",
-    "liveTag": "En ligne",
-    "categories": {
-      "development": "Développement",
-      "architecture": "Architecture"
-    },
-    "groups": [
+  "contact": {
+    "label": "Contact",
+    "title": "Parlons-en.",
+    "subtitle": "Une idée, un problème, ou un système à construire ? Je suis ouvert aux missions freelance, aux collaborations et au conseil technique.",
+    "available": "Disponible pour freelance & collaboration",
+    "emailLabel": "Email",
+    "copy": "Copier",
+    "copied": "Copié",
+    "copyAria": "Copier l'adresse email",
+    "whatsappCta": "Écrivez-moi sur WhatsApp",
+    "whatsappMessage": "Bonjour Brad, je souhaite discuter de mon projet avec vous.",
+    "emailCta": "Envoyer un email",
+    "elsewhere": "Ailleurs",
+    "localTime": "Douala",
+    "faqTitle": "Avant d'en parler",
+    "faq": [
       {
-        "category": "Produit & Web",
-        "items": [
-          { "name": "React", "level": "01" },
-          { "name": "Next.js", "level": "02" },
-          { "name": "JavaScript / TypeScript", "level": "03" },
-          { "name": "Tailwind / CSS", "level": "04" }
-        ]
+        "q": "Quels types de projets prenez-vous en charge ?",
+        "a": "Applications web, outils internes, systèmes d'automatisation, intégrations IA et applications mobiles. Je me concentre sur les projets qui résolvent de vrais problèmes opérationnels pour les entreprises."
       },
       {
-        "category": "Automatisation & Backend",
-        "items": [
-          { "name": "n8n", "level": "05" },
-          { "name": "Python", "level": "06" },
-          { "name": "FastAPI", "level": "07" },
-          { "name": "Node.js", "level": "08" }
-        ]
+        "q": "Combien de temps dure un projet typique ?",
+        "a": "Cela dépend de la portée. Une landing page ou un outil simple prend 1 à 2 semaines. Une application web complète prend 4 à 8 semaines. Je vous donne un calendrier clair après avoir compris vos besoins."
       },
       {
-        "category": "Infrastructure",
-        "items": [
-          { "name": "Configuration VPS", "level": "09" },
-          { "name": "Linux & Nginx", "level": "10" },
-          { "name": "Docker", "level": "11" },
-          { "name": "SSL / domaine", "level": "12" }
-        ]
+        "q": "Travaillez-vous avec des clients hors du Cameroun ?",
+        "a": "Oui. Je travaille à distance avec des clients du monde entier. La communication se fait via WhatsApp, email ou appels vidéo selon votre préférence."
       },
       {
-        "category": "DevOps & Livraison",
-        "items": [
-          { "name": "GitHub Actions", "level": "13" },
-          { "name": "Pipelines CI / CD", "level": "14" },
-          { "name": "Monitoring & logs", "level": "15" },
-          { "name": "Automatisation de déploiement", "level": "16" }
-        ]
+        "q": "Quelles technologies utilisez-vous principalement ?",
+        "a": "React, Next.js, Node.js, Python, n8n pour l'automatisation, et diverses bases de données. Je choisis la stack qui correspond le mieux aux besoins de votre projet."
       },
       {
-        "category": "Compétences IA",
-        "items": [
-          { "name": "Intégration LLM", "level": "17" },
-          { "name": "Prompt engineering", "level": "18" },
-          { "name": "Pipelines RAG", "level": "19" },
-          { "name": "Chatbots IA", "level": "20" }
-        ]
-      },
-      {
-        "category": "Développement Mobile",
-        "items": [
-          { "name": "React Native", "level": "21" },
-          { "name": "Expo", "level": "22" },
-          { "name": "PWA", "level": "23" },
-          { "name": "TODO : ajouter frameworks mobile", "level": "24" }
-        ]
+        "q": "Pouvez-vous travailler avec une équipe ou un codebase existant ?",
+        "a": "Absolument. Je peux rejoindre votre équipe en tant que prestataire, reprendre un projet existant, ou construire quelque chose de nouveau de zéro."
       }
     ]
   },
   "footer": {
-    "cta": {
-      "available": "Disponible pour freelance & collaboration",
-      "title": "Construisons quelque chose",
-      "titleHighlight": "d'impactant",
-      "startProject": "Démarrer un projet",
-      "scheduleCall": "Planifier un appel"
+    "designed": "Conçu & construit avec intention, à Douala.",
+    "top": "Retour en haut",
+    "rights": "© {{year}} Brad Emery"
+  },
+  "case": {
+    "back": "Tous les projets",
+    "overview": "Aperçu",
+    "context": "Contexte",
+    "problem": "Problème",
+    "objectives": "Objectifs",
+    "approach": "Approche technique",
+    "decisions": "Décisions d'ingénierie",
+    "implementation": "Mise en œuvre",
+    "challenges": "Défis",
+    "results": "Résultats",
+    "features": "Ce qu'il fait",
+    "architecture": "Stack par couche",
+    "architectureNote": "La place de chaque technologie dans le système.",
+    "layers": {
+      "interface": "Interface",
+      "services": "Services & logique",
+      "data": "Données"
     },
-    "brand": {
-      "name": "Brad Studio",
-      "description": "Développeur fullstack créant des expériences numériques propres et réactives."
+    "technologies": "Technologies",
+    "links": "Liens",
+    "live": "Projet en ligne",
+    "source": "Code source",
+    "pendingTitle": "L'étude complète est en cours de rédaction.",
+    "pendingBody": "Le problème, les décisions, les défis et les résultats de ce projet sont encore en cours de documentation. Demandez-moi, et je vous le présente avec une démo en direct.",
+    "ask": "Me parler de ce projet",
+    "askMessage": "Bonjour Brad, j'aimerais en savoir plus sur {{title}}.",
+    "next": "Projet suivant",
+    "notFound": "Ce projet n'existe pas (encore).",
+    "notFoundCta": "Retour aux projets"
+  },
+  "notFound": {
+    "title": "Signal perdu.",
+    "body": "Cette page n'existe pas. Le reste du studio, si.",
+    "cta": "Retour à l'index"
+  },
+  "story": {
+    "yourProject": "Votre projet",
+    "start": "Démarrer un projet",
+    "nav": {
+      "skills": "Compétences",
+      "home": "Brad Studio, retour au début"
     },
-    "explore": "Explorer",
-    "connect": "Connecter",
-    "designed": "Conçu & construit avec",
-    "intention": "intention"
-  },
-  "language": {
-    "en": "EN",
-    "fr": "FR",
-    "switch": "Changer de langue"
-  },
-  "contact": {
-    "label": "Contact",
-    "number": "09",
-    "title": "Parlons",
-    "titleHighlight": "de",
-    "titleEnd": "votre projet",
-    "subtitle": "Une idée, un problème, ou un système à construire ? Je suis ouvert aux missions freelance, aux collaborations et au conseil technique.",
-    "emailLabel": "Email",
-    "email": "emerybrad4@gmail.com",
-    "locationLabel": "Localisation",
-    "location": "Douala, Cameroun",
-    "whatsappLabel": "WhatsApp",
-    "whatsapp": "+237 671 810 319",
-    "whatsappCta": "Écrivez-moi sur WhatsApp",
-    "emailCta": "Envoyer un email"
-  },
-  "faq": {
-    "label": "FAQ",
-    "title": "Questions",
-    "titleHighlight": "fréquentes",
-    "subtitle": "Des réponses rapides avant de commencer.",
-    "items": [
-      {
-        "question": "Quels types de projets prenez-vous en charge ?",
-        "answer": "Applications web, outils internes, systèmes d'automatisation, intégrations IA et applications mobiles. Je me concentre sur les projets qui résolvent de vrais problèmes opérationnels pour les entreprises."
+    "hero": {
+      "lead": "Développeur fullstack à Douala, au Cameroun. Je construis des applications web, des systèmes temps réel, des automatisations et des outils IA pour les fondateurs et leurs équipes.",
+      "work": "Voir les projets",
+      "hint": "Faites défiler pour traverser le verre",
+      "loading": "Construction du port, {{n}} %"
+    },
+    "about": {
+      "line1": "Je travaille à Douala, ville portuaire au bord du Wouri. Ici, rien ne compte tant que ce n'est pas livré.",
+      "line2": "Je conçois donc des systèmes complets, de l'interface au serveur, et je reste jusqu'à la mise en ligne."
+    },
+    "journey": {
+      "title": "Je construis depuis 2020"
+    },
+    "work": {
+      "title": "Projets choisis",
+      "open": "Ouvrir l'étude de cas",
+      "lines": {
+        "ticketflow": "Une salle d'attente pleine, appelée un numéro clair à la fois.",
+        "web-radio": "Un studio à l'antenne, des auditeurs partout ailleurs.",
+        "school-management": "Élèves, enseignants, classes et emplois du temps au même endroit.",
+        "online-exam": "Des examens chronométrés, notés et protégés contre la triche.",
+        "voice-agent": "Dites-le, l'ordinateur le fait.",
+        "ai-slides": "Un document entre, une présentation sort.",
+        "vendeo": "Toute une boutique, gérée depuis un seul écran.",
+        "delivery-platform": "Un seul système, au nom de chaque agence.",
+        "logis-dherguine": "Des séjours meublés à Yaoundé, réservés en ligne.",
+        "nems-service": "Tout le catalogue d'un imprimeur, à un message du devis.",
+        "neanx": "Un studio logiciel, expliqué simplement.",
+        "byn-delivery": "De la boutique à la porte du client, à Douala.",
+        "mangwa-service": "Le prix d'un envoi depuis la Chine, avant de demander.",
+        "eluvin": "Le support client sur WhatsApp, assuré par l'IA."
       },
-      {
-        "question": "Combien de temps dure un projet typique ?",
-        "answer": "Cela dépend de la portée. Une landing page ou un outil simple prend 1 à 2 semaines. Une application web complète prend 4 à 8 semaines. Je vous donne un calendrier clair après avoir compris vos besoins."
-      },
-      {
-        "question": "Travaillez-vous avec des clients hors du Cameroun ?",
-        "answer": "Oui. Je travaille à distance avec des clients du monde entier. La communication se fait via WhatsApp, email ou appels vidéo selon votre préférence."
-      },
-      {
-        "question": "Quelles technologies utilisez-vous principalement ?",
-        "answer": "React, Next.js, Node.js, Python, n8n pour l'automatisation, et diverses bases de données. Je choisis la stack qui correspond le mieux aux besoins de votre projet."
-      },
-      {
-        "question": "Pouvez-vous travailler avec une équipe ou un codebase existant ?",
-        "answer": "Absolument. Je peux rejoindre votre équipe en tant que prestataire, reprendre un projet existant, ou construire quelque chose de nouveau de zéro."
-      }
-    ]
-  },
-  "whatsapp": {
-    "label": "WhatsApp",
-    "ariaLabel": "Me contacter sur WhatsApp",
-    "message": "Bonjour Brad, je souhaite discuter de mon projet avec vous."
+      "visit": "Voir le site",
+      "progress": "En développement"
+    },
+    "index": {
+      "title": "Quatre autres systèmes"
+    },
+    "stack": {
+      "title": "Six compétences, un seul terminal",
+      "used": "Utilisé dans"
+    },
+    "process": {
+      "title": "Comment votre projet se construit",
+      "step": "Étape {{n}} sur {{total}}"
+    },
+    "contact": {
+      "title": "Livrons le vôtre",
+      "body": "Parlez-moi de l'idée, du problème ou du système dont vous avez besoin. Je prends des missions freelance, des collaborations et du conseil technique, en français ou en anglais.",
+      "copy": "Copier l'adresse e-mail"
+    },
+    "case": {
+      "askTitle": "Envie de toute l'histoire ?",
+      "askBody": "Interrogez-moi sur le problème, les décisions et le résultat. Je peux vous présenter le projet lors d'un appel.",
+      "shot": "{{title}}, écran {{n}}"
+    },
+    "lost": {
+      "title": "Il n'y a pas de page à cette adresse.",
+      "cta": "Aller à l'accueil"
+    }
   }
 }
