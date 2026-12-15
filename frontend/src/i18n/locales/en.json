@@ -1,29 +1,59 @@
 {
-  "brand": {
-    "name": "Brad Studio",
-    "initial": "BE",
-    "firstName": "Brad",
-    "lastName": "Emery",
-    "fullName": "Brad Emery",
-    "location": "Douala, Cameroon"
+  "meta": {
+    "title": "Brad Emery — Fullstack Developer · Brad Studio",
+    "description": "Brad Emery is a fullstack developer in Douala, Cameroon, building real products for founders and teams: web apps, real-time systems, automation and AI tools."
   },
   "nav": {
-    "home": "Home",
+    "home": "Index",
     "about": "About",
     "work": "Work",
-    "mobile": "Mobile",
-    "journey": "Journey",
-    "solutions": "Solutions",
+    "stack": "Stack",
     "process": "Process",
-    "services": "Services",
-    "impact": "Impact",
+    "journey": "Journey",
     "contact": "Contact",
+    "menu": "Menu",
     "close": "Close",
-    "copyright": "© {{year}} Brad Emery — Douala"
+    "talk": "Let's talk",
+    "skip": "Skip to content",
+    "primary": "Primary",
+    "lang": "Switch language",
+    "progress": "Reading progress"
+  },
+  "preloader": {
+    "label": "Loading Brad Studio"
   },
   "hero": {
-    "welcome": "BRAD STUDIO",
+    "role": "Fullstack developer",
+    "studio": "studio",
+    "location": "Douala, Cameroon",
+    "available": "Available for freelance & collaboration",
+    "localTime": "Local time",
+    "statement": "I build *real products* for founders and teams — clear interfaces, sharp decisions, fast execution.",
+    "sub": "Web apps, internal tools, real-time systems and automation, delivered cleanly from concept to launch.",
+    "cta": "See selected work",
+    "ctaSecondary": "Start a project",
     "scroll": "Scroll",
+    "portraitAlt": "Black and white portrait of Brad Emery wearing clear glasses",
+    "figure": "Fig. 00 — The developer"
+  },
+  "about": {
+    "label": "About",
+    "statement": "I don't just build interfaces — I design *complete systems* that move operations forward.",
+    "lead": "Fullstack developer focused on scalable web applications, automation systems and AI-powered tools.",
+    "body": "I design and build applications that balance clean interfaces with solid backends — from real-time dashboards to workflow automation. Every project is a chance to learn, refine, and ship something useful.",
+    "quote": "I aim to keep learning, collaborating, and shipping digital products that connect people with technology.",
+    "photoAlt": "Brad Emery seen in an arched mirror, hand on his chin, in a barbershop in Douala",
+    "caption": "Fig. 01 — Self-portrait in an arched mirror, Douala.",
+    "details": {
+      "based": "Based in",
+      "basedValue": "Douala, Cameroon",
+      "experience": "Building since",
+      "experienceValue": "2020 · 5+ years",
+      "focus": "Focus",
+      "focusValue": "Fullstack development",
+      "email": "Write to"
+    },
+    "sectorsLabel": "Built for operations in",
     "sectors": [
       "Freight & Logistics",
       "Clinics & Health",
@@ -37,373 +67,391 @@
       "Education",
       "Real Estate",
       "B2B Operations"
-    ],
-    "introLabel": "Intro",
-    "introHeadline": "I'm a versatile",
-    "introHeadlineHighlight": "fullstack developer",
-    "introHeadlineEnd": "who builds",
-    "introHeadlineEndHighlight": "real products",
-    "introHeadlineTail": "for founders and teams. I focus on clear interfaces, sharp decisions, and fast execution.",
-    "introParagraph": "I turn ideas into working software — web apps, internal tools, and automation — delivered cleanly from concept to launch.",
-    "introTags": ["Web Apps", "Automation", "AI Tools"],
-    "seeWork": "See my Work",
-    "workLabel": "Work",
-    "workNumber": "01",
-    "workTitle": "Branding & Digital Products",
-    "workDescription": "From brand strategy and visual identity to full web applications and internal tools — built around how your business actually works.",
-    "workItems": [
-      "Brand Strategy and Messaging",
-      "Logo & Visual Identity",
-      "Web Applications",
-      "Internal Tools & Dashboards",
-      "Workflow Automation",
-      "AI Integrations"
     ]
   },
-  "about": {
-    "label": "About",
-    "number": "02",
-    "title": "A",
-    "titleHighlight": "fullstack developer",
-    "titleEnd": "building software that solves",
-    "titleEndHighlight": "real operational problems.",
-    "positioning": "Fullstack developer focused on scalable web applications, automation systems, and AI-powered tools.",
-    "description": "I design and build applications that balance clean interfaces with solid backends — from real-time dashboards to workflow automation. Every project is a chance to learn, refine, and ship something useful.",
-    "positioning2": "I don't just build interfaces — I design complete systems that move your operations forward.",
-    "details": {
-      "label": "Details",
-      "email": "Email",
-      "location": "Location",
-      "experience": "Experience",
-      "focus": "Focus",
-      "emailValue": "emerybrad4@gmail.com",
-      "locationValue": "Douala, Cameroon",
-      "experienceValue": "5+ years",
-      "focusValue": "Fullstack Development"
-    },
-    "skills": [
-      "HTML5 / CSS3",
-      "JavaScript (ES6+)",
-      "React & Vite",
-      "Bootstrap 5",
-      "Framer Motion",
-      "Node.js",
-      "Python",
-      "REST APIs",
-      "Git"
-    ],
-    "quote": "I aim to keep learning, collaborating, and shipping digital products that connect people with technology."
-  },
-  "solutions": {
-    "label": "Solutions",
-    "number": "03",
-    "title": "What I",
-    "titleHighlight": "Build",
+  "capabilities": {
+    "label": "What I build",
+    "title": "Six kinds of *systems*.",
+    "intro": "Each one is built around how a business actually works — from launch to scale.",
     "items": [
       {
-        "title": "Web Applications",
-        "description": "Custom dashboards, admin panels, and SaaS platforms",
-        "items": ["Custom dashboards", "Admin panels", "SaaS platforms"]
+        "title": "Web applications",
+        "description": "Custom dashboards, admin panels and SaaS platforms.",
+        "items": [
+          "Custom dashboards",
+          "Admin panels",
+          "SaaS platforms"
+        ]
       },
       {
-        "title": "Business Automation",
-        "description": "Task automation systems and workflow integration",
-        "items": ["Task automation", "Workflow automation (n8n, APIs)", "AI integrations"]
+        "title": "Real-time systems",
+        "description": "Live dashboards, queues and monitoring.",
+        "items": [
+          "Queue systems (TicketFlow)",
+          "Live dashboards",
+          "Monitoring systems"
+        ]
       },
       {
-        "title": "Real-Time Systems",
-        "description": "Live dashboards and monitoring systems",
-        "items": ["Queue systems (TicketFlow)", "Live dashboards", "Monitoring systems"]
+        "title": "Business automation",
+        "description": "Task automation and workflow integration.",
+        "items": [
+          "Task automation",
+          "Workflow automation (n8n, APIs)",
+          "WhatsApp automations"
+        ]
       },
       {
-        "title": "AI-Powered Tools",
-        "description": "Chatbots and content generation systems",
-        "items": ["Chatbots", "Content generation", "Smart assistants"]
+        "title": "AI-powered tools",
+        "description": "Chatbots, content generation and smart assistants.",
+        "items": [
+          "Chatbots",
+          "Content generation",
+          "Smart assistants"
+        ]
       },
       {
-        "title": "Desktop & Hybrid Apps",
-        "description": "Internal business software and tools",
-        "items": ["WinForms tools", "Internal business software"]
+        "title": "Mobile apps",
+        "description": "Cross-platform apps that feel native on iOS and Android.",
+        "items": [
+          "React Native",
+          "Expo",
+          "PWA",
+          "Offline support"
+        ]
+      },
+      {
+        "title": "Desktop & internal tools",
+        "description": "Internal business software built for the people who run operations.",
+        "items": [
+          "WinForms tools",
+          "Internal business software",
+          "Reporting & exports"
+        ]
       }
     ]
   },
+  "work": {
+    "label": "Selected work",
+    "title": "Selected",
+    "titleEm": "work",
+    "intro": "Each project is a real problem solved with clean code, thoughtful design, and a focus on the end user.",
+    "count": "{{shown}} featured · {{total}} total",
+    "read": "Read the case study",
+    "open": "Open",
+    "role": "Role",
+    "stack": "Stack",
+    "category": "Type",
+    "year": "Year",
+    "client": "For",
+    "indexTitle": "Index",
+    "indexIntro": "More systems — automations, desktop software and AI tools.",
+    "artLabel": "Illustration of {{title}}"
+  },
+  "projects": {
+    "vendeo": {
+      "title": "Vendeo",
+      "subtitle": "Multi-vendor commerce platform",
+      "category": "Commerce platform",
+      "role": "Fullstack Developer",
+      "summary": "Each merchant runs an online shop, stock, counter sales and marketing from one panel.",
+      "features": [
+        "Sales dashboard and statistics",
+        "Orders, stock and customers",
+        "Point of sale for the shop counter",
+        "Storefront that installs like an app",
+        "Several shops under one owner"
+      ]
+    },
+    "delivery-platform": {
+      "title": "Delivery Platform",
+      "subtitle": "White-label system for delivery agencies",
+      "category": "SaaS, in development",
+      "role": "Product design and development",
+      "summary": "A system any delivery agency can run under its own name: orders, drivers, live tracking, cash and merchants.",
+      "problem": "Local delivery agencies run on a notebook, phone calls and WhatsApp threads. Nobody can say at once where an order, a driver or the cash is.",
+      "approach": "One codebase for every agency. The name, zones, prices and services are settings, never separate versions of the code.",
+      "decisions": [
+        "Pasting a WhatsApp message is enough to start an order",
+        "The driver app keeps working on a weak connection and syncs later",
+        "Every status, price change and cash movement records who did it, when and why"
+      ],
+      "features": [
+        "Order intake and dispatch",
+        "Driver mobile app",
+        "Public tracking link",
+        "Proof of delivery with a code",
+        "Cash and merchant accounts"
+      ]
+    },
+    "logis-dherguine": {
+      "title": "Logis D'Herguine",
+      "subtitle": "Booking site for furnished stays in Yaoundé",
+      "category": "Booking platform",
+      "role": "Fullstack Developer",
+      "summary": "Guests pick dates, see the apartments and event spaces, and book online. The hosts manage it all from their own panel.",
+      "features": [
+        "Search by dates and guests",
+        "Apartments, pool and event spaces",
+        "Photo gallery and video",
+        "Host panel with calendar and pricing"
+      ]
+    },
+    "nems-service": {
+      "title": "Nem's Service",
+      "subtitle": "Catalogue for a printing and design company",
+      "category": "Catalogue and admin panel",
+      "role": "Fullstack Developer",
+      "summary": "Customers browse printed products and gift sets, then ask for a quote on WhatsApp. The team updates the catalogue from a phone.",
+      "features": [
+        "Searchable product catalogue",
+        "Gift sets and categories",
+        "Quote requests on WhatsApp",
+        "Mobile-first admin panel"
+      ]
+    },
+    "neanx": {
+      "title": "neanx",
+      "subtitle": "Website of a software studio",
+      "category": "Company website",
+      "role": "Web Developer",
+      "summary": "The site of neanx, a studio that builds websites, business software and automation. It runs in French and English.",
+      "features": [
+        "Services, industries and projects",
+        "French and English",
+        "Direct contact on WhatsApp"
+      ]
+    },
+    "byn-delivery": {
+      "title": "BYN Delivery",
+      "subtitle": "Website for a delivery company in Douala",
+      "category": "Company website",
+      "role": "Web Developer",
+      "summary": "Shop owners in Douala see how collection, storage and delivery work, look up a parcel and send a request on WhatsApp.",
+      "features": [
+        "Delivery steps explained",
+        "Parcel lookup",
+        "Requests on WhatsApp",
+        "Scroll animation"
+      ]
+    },
+    "mangwa-service": {
+      "title": "Mangwa Service",
+      "subtitle": "Freight site, China to Côte d'Ivoire",
+      "category": "Logistics website",
+      "role": "Web Developer",
+      "summary": "Importers estimate their air or sea freight, compare prices and follow a parcel before they contact the company.",
+      "features": [
+        "Freight cost calculator",
+        "Parcel and container lookup",
+        "Air, shared and full container prices",
+        "Quotes on WhatsApp"
+      ]
+    },
+    "eluvin": {
+      "title": "Eluvin",
+      "subtitle": "Waitlist for an AI support product",
+      "category": "Launch page",
+      "role": "Web Developer",
+      "summary": "One page for a product that answers customer questions on WhatsApp and Telegram with AI. Visitors leave an email to get early access.",
+      "features": [
+        "Early access sign-up",
+        "One message, one action"
+      ]
+    },
+    "ticketflow": {
+      "title": "TicketFlow",
+      "subtitle": "Queue management system",
+      "category": "Real-time system",
+      "summary": "Enterprise queue management with ticket generation, a staff dashboard and real-time display screens.",
+      "role": "Fullstack Developer",
+      "features": [
+        "Ticket generation",
+        "Staff dashboard",
+        "Real-time display screens"
+      ]
+    },
+    "web-radio": {
+      "title": "Web Radio",
+      "subtitle": "Broadcast platform",
+      "category": "Media & streaming",
+      "summary": "A web radio platform with live streaming, playlist management and real-time audio delivery.",
+      "role": "Frontend Developer",
+      "context": "Built as Frontend Developer at MNLV Media in 2025, for broadcast media.",
+      "features": [
+        "Live streaming",
+        "Playlist management",
+        "Real-time audio delivery"
+      ]
+    },
+    "school-management": {
+      "title": "School Management",
+      "subtitle": "Administration platform",
+      "category": "Web platform",
+      "summary": "A complete platform to manage students, teachers, classes and schedules.",
+      "role": "Fullstack Developer",
+      "features": [
+        "Students",
+        "Teachers",
+        "Classes",
+        "Schedules"
+      ]
+    },
+    "online-exam": {
+      "title": "Online Exam",
+      "subtitle": "Assessment platform",
+      "category": "Web platform",
+      "summary": "A secure online exam system with a timer, grading and anti-cheating logic.",
+      "role": "Fullstack Developer",
+      "features": [
+        "Exam timer",
+        "Grading",
+        "Anti-cheating logic"
+      ]
+    },
+    "voice-agent": {
+      "title": "Voice Agent",
+      "subtitle": "Desktop automation",
+      "category": "Automation",
+      "summary": "A Python voice assistant that executes system commands and automates desktop tasks.",
+      "role": "Solo Developer",
+      "features": [
+        "Speech recognition",
+        "System commands",
+        "Desktop task automation"
+      ]
+    },
+    "ai-slides": {
+      "title": "AI Slides",
+      "subtitle": "PowerPoint generator",
+      "category": "AI tool",
+      "summary": "An automated system that turns documents into structured presentation slides.",
+      "role": "Solo Developer",
+      "features": [
+        "Document input",
+        "AI-structured slides",
+        "Presentation output"
+      ]
+    },
+    "drive-automation": {
+      "title": "Drive Reports",
+      "subtitle": "Google Drive automation",
+      "category": "Automation",
+      "summary": "A workflow that monitors cloud storage and auto-generates formatted outputs from uploaded files.",
+      "role": "Solo Developer",
+      "features": [
+        "Cloud storage monitoring",
+        "Automatic formatted outputs"
+      ]
+    },
+    "inventory": {
+      "title": "Inventory",
+      "subtitle": "Desktop stock manager",
+      "category": "Desktop app",
+      "summary": "A desktop application for tracking stock levels, orders and supplier information.",
+      "role": "Solo Developer",
+      "features": [
+        "Stock levels",
+        "Orders",
+        "Supplier records"
+      ]
+    },
+    "support-chatbot": {
+      "title": "Support Chatbot",
+      "subtitle": "Customer support AI",
+      "category": "AI tool",
+      "summary": "An AI-powered chatbot for handling common customer inquiries and support tickets.",
+      "role": "Solo Developer",
+      "features": [
+        "Common inquiries",
+        "Support tickets"
+      ]
+    },
+    "workflow-tool": {
+      "title": "Workflow Tool",
+      "subtitle": "Task automation builder",
+      "category": "Automation",
+      "summary": "A custom workflow builder to automate repetitive business tasks.",
+      "role": "Solo Developer",
+      "features": [
+        "Workflow builder",
+        "Repetitive task automation"
+      ]
+    }
+  },
+  "universe": {
+    "label": "Technical universe",
+    "title": "One product mind,",
+    "titleEm": "six disciplines.",
+    "intro": "Pick a discipline to see the tools I use there — and the projects that prove it.",
+    "center": "Product engineering",
+    "centerDesc": "Architecture, UI/UX and system design hold the rest together.",
+    "evidence": "Proven in",
+    "noEvidence": "Part of my day-to-day toolkit; no project case study yet.",
+    "tools": "{{count}} tools",
+    "clusters": {
+      "frontend": {
+        "name": "Frontend",
+        "desc": "Interfaces that are clear, fast and pleasant to use."
+      },
+      "backend": {
+        "name": "Backend & data",
+        "desc": "APIs, real-time services and the databases behind them."
+      },
+      "automation": {
+        "name": "Automation",
+        "desc": "Removing repetitive work across teams and tools."
+      },
+      "ai": {
+        "name": "AI engineering",
+        "desc": "LLM features that solve a concrete operational problem."
+      },
+      "infra": {
+        "name": "Infra & delivery",
+        "desc": "Servers, containers and pipelines that keep products live."
+      },
+      "mobile": {
+        "name": "Mobile & desktop",
+        "desc": "Apps for phones, offline use and internal workstations."
+      }
+    }
+  },
   "process": {
-    "label": "Process",
-    "number": "04",
-    "title": "How I",
-    "titleHighlight": "Work",
+    "label": "How I build",
+    "title": "From problem",
+    "titleEm": "to production.",
+    "intro": "Five steps, repeated in small, working increments.",
+    "drag": "Keep scrolling",
     "steps": [
       {
-        "number": "01",
         "title": "Understand the problem",
         "description": "I dig into your business challenges and goals before writing a line of code."
       },
       {
-        "number": "02",
         "title": "Design the solution",
         "description": "A clear roadmap and technical architecture everyone can follow."
       },
       {
-        "number": "03",
         "title": "Build fast & clean",
         "description": "Modern best practices and clean code, shipped in small working increments."
       },
       {
-        "number": "04",
-        "title": "Test & optimize",
-        "description": "Quality, performance, and reliability checked before launch."
+        "title": "Test & optimise",
+        "description": "Quality, performance and reliability checked before launch."
       },
       {
-        "number": "05",
         "title": "Deploy & support",
-        "description": "Smooth launch and ongoing support after go-live."
-      }
-    ]
-  },
-  "services": {
-    "label": "Services",
-    "number": "05",
-    "title": "Services I",
-    "titleHighlight": "Offer",
-    "whatsappCta": "Discuss on WhatsApp",
-    "priceLabel": "Custom quote",
-    "discussPlan": "Discuss this plan",
-    "solutionsLabel": "Solutions",
-    "solutionsTitle": "Tailored",
-    "solutionsTitleHighlight": "solutions",
-    "solutionsSubtitle": "Each solution is built around how your business actually works — from launch to scale.",
-    "items": [
-      {
-        "title": "Fullstack Web Development",
-        "description": "Complete web applications from concept to deployment, tailored to your business."
-      },
-      {
-        "title": "Automation Systems",
-        "description": "Streamline repetitive tasks and workflows to save time and reduce errors."
-      },
-      {
-        "title": "API Development & Integration",
-        "description": "Connect your systems with robust APIs and third-party integrations."
-      },
-      {
-        "title": "UI/UX Design",
-        "description": "Intuitive interfaces that users can actually enjoy using."
-      },
-      {
-        "title": "System Architecture",
-        "description": "Scalable, maintainable systems that grow with your business."
-      },
-      {
-        "title": "Technical Consulting",
-        "description": "Guidance on technology decisions and digital strategy."
+        "description": "A smooth launch, and ongoing support after go-live."
       }
     ],
-    "plans": [
-      {
-        "name": "E-commerce Systems",
-        "tag": "Build & scale",
-        "highlight": "Most requested",
-        "description": "Online stores, product flows, checkout logic, inventory sync, and sales tracking.",
-        "features": ["Shopify / custom storefront", "Payment setup", "Inventory automation", "Marketing funnels"]
-      },
-      {
-        "name": "Mobile Apps",
-        "tag": "Launch fast",
-        "highlight": "MVP ready",
-        "description": "Native-feeling mobile experiences for service businesses, internal tools, and customer portals.",
-        "features": ["iOS / Android MVP", "User login & dashboard", "Push notifications", "App maintenance"]
-      },
-      {
-        "name": "Automation",
-        "tag": "Operational gain",
-        "highlight": "ROI focused",
-        "description": "Use n8n, webhooks, and integrations to remove repetitive work across teams and tools.",
-        "features": ["n8n workflows", "CRM + ERP sync", "WhatsApp automations", "Task routing"]
-      },
-      {
-        "name": "ERP & Internal Tools",
-        "tag": "Control your ops",
-        "highlight": "Business logic",
-        "description": "Dashboards, admin tools, reporting panels, and operational systems built around your workflow.",
-        "features": ["Internal dashboards", "Role-based access", "Reporting & exports", "Alerts & notifications"]
-      },
-      {
-        "name": "Maintenance",
-        "tag": "Keep it live",
-        "highlight": "Always online",
-        "description": "Support, monitoring, deployment fixes, updates, and performance tuning for production systems.",
-        "features": ["Bug fixes", "Hosting monitoring", "Deployments", "Security updates"]
-      },
-      {
-        "name": "AI + Process Ideas",
-        "tag": "New revenue",
-        "highlight": "Ideas to product",
-        "description": "Concept validation, smart workflows, and rapid prototypes for ideas that need a clear technical roadmap.",
-        "features": ["Discovery sprint", "Prototype design", "Architecture plan", "Growth automation"]
-      }
-    ]
+    "end": "Then the loop starts again, with the next problem."
   },
-  "projects": {
-    "label": "Work",
-    "number": "03",
-    "title": "Selected",
-    "titleHighlight": "Projects",
-    "subtitle": "that showcase",
-    "subtitleHighlight": "real-world problem solving.",
-    "description": "Each project is a real problem solved with clean code, thoughtful design, and a focus on the end user.",
-    "viewProject": "View Project",
-    "roleLabel": "Role",
-    "stackLabel": "Stack",
-    "items": [
-      {
-        "id": 1,
-        "title": "TicketFlow Queue System",
-        "summary": "Enterprise queue management with ticket generation, staff dashboard, and real-time display screens.",
-        "role": "Fullstack Developer",
-        "path": "/src/assets/ticketflow.png",
-        "tech": ["React", "Node.js", "WebSocket", "MySQL"],
-        "liveLink": "TODO: add live URL"
-      },
-      {
-        "id": 2,
-        "title": "School Management System",
-        "summary": "Full platform to manage students, teachers, classes, and schedules.",
-        "role": "Fullstack Developer",
-        "path": "/src/assets/school.png",
-        "tech": ["React", "PHP", "MySQL"],
-        "liveLink": "TODO: add live URL"
-      },
-      {
-        "id": 3,
-        "title": "Online Exam Platform",
-        "summary": "Secure online exam system with timer, grading, and anti-cheating logic.",
-        "role": "Fullstack Developer",
-        "path": "/src/assets/school.png",
-        "tech": ["React", "Node.js", "MongoDB"],
-        "liveLink": "TODO: add live URL"
-      },
-      {
-        "id": 4,
-        "title": "Voice Control Automation Agent",
-        "summary": "Python voice assistant that executes system commands and automates desktop tasks.",
-        "role": "Solo Developer",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "SpeechRecognition", "OS"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 5,
-        "title": "AI PowerPoint Generator",
-        "summary": "Automated system that turns documents into structured presentation slides.",
-        "role": "Solo Developer",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "AI", "API"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 6,
-        "title": "Google Drive Report Automation",
-        "summary": "Workflow that monitors cloud storage and auto-generates formatted outputs from uploaded files.",
-        "role": "Solo Developer",
-        "path": "/src/assets/python.png",
-        "tech": ["Node.js", "Google API"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 7,
-        "title": "Inventory Management System",
-        "summary": "Desktop application for tracking stock levels, orders, and supplier information.",
-        "role": "Solo Developer",
-        "path": "/src/assets/ticketflow.png",
-        "tech": ["C#", "WinForms", "SQLite"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 8,
-        "title": "Customer Support Chatbot",
-        "summary": "AI-powered chatbot for handling common customer inquiries and support tickets.",
-        "role": "Solo Developer",
-        "path": "/src/assets/python.png",
-        "tech": ["Python", "NLP", "API"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 9,
-        "title": "Task & Workflow Automation Tool",
-        "summary": "Custom workflow builder to automate repetitive business tasks.",
-        "role": "Solo Developer",
-        "path": "/src/assets/python.png",
-        "tech": ["Node.js", "Automation"],
-        "liveLink": "TODO: add live URL or source link"
-      },
-      {
-        "id": 10,
-        "title": "Web Radio Solution",
-        "summary": "Web radio platform with live streaming, playlist management, and real-time audio delivery.",
-        "role": "Frontend Developer",
-        "path": "/src/assets/lastest_project.PNG",
-        "tech": ["React", "Node.js", "WebSocket"],
-        "liveLink": "TODO: add live URL"
-      }
-    ]
-  },
-  "useCases": {
-    "label": "Impact",
-    "number": "06",
-    "title": "What I can help you",
-    "titleHighlight": "achieve",
-    "items": [
-      "Reduce manual work with automation",
-      "Build internal tools for your team",
-      "Launch your SaaS product",
-      "Digitize your business operations",
-      "Improve customer experience"
-    ],
-    "cta": "I work with businesses of all sizes to turn ideas into working software that drives real results."
-  },
-  "mobileApp": {
-    "label": "Mobile",
-    "number": "04",
-    "title": "Native-feeling",
-    "titleHighlight": "mobile apps",
-    "description": "I build cross-platform mobile experiences that feel native on iOS and Android — from MVPs to production-ready apps your users actually enjoy.",
-    "stackLabel": "Mobile Stack",
-    "capabilities": ["React Native", "Expo", "PWA", "iOS", "Android", "Push Notifications", "Offline Support", "App Store Deployment"],
-    "features": [
-      {
-        "title": "Cross-Platform MVPs",
-        "description": "Ship to both iOS and Android from a single codebase, fast."
-      },
-      {
-        "title": "User Authentication",
-        "description": "Secure login flows, dashboards, and role-based access."
-      },
-      {
-        "title": "Real-Time Features",
-        "description": "Live data sync, chat, and notifications that feel instant."
-      },
-      {
-        "title": "Offline-First",
-        "description": "Apps that work without connectivity and sync when back online."
-      },
-      {
-        "title": "Native Performance",
-        "description": "Smooth 60fps animations and native gestures on every device."
-      },
-      {
-        "title": "Store Deployment",
-        "description": "Full App Store and Google Play submission and maintenance."
-      }
-    ],
-    "cta": "Discuss a mobile project"
-  },
-  "roadmap": {
+  "journey": {
     "label": "Journey",
-    "title": "The",
-    "titleHighlight": "Path",
-    "titleEnd": "So Far",
-    "education": "Education & Learning",
-    "experience": "Professional Experience",
+    "title": "The path",
+    "titleEm": "so far.",
+    "education": "Education & learning",
+    "experience": "Professional experience",
     "continued": "To be continued",
     "milestones": [
       {
@@ -423,174 +471,186 @@
       },
       {
         "year": "2023",
-        "title": "First Year University",
+        "title": "First year at university",
         "description": "Focused on backend with PHP and MySQL. Built APIs, explored .NET with WinForms and SQLite, and shipped full-stack projects."
       },
       {
         "year": "2024",
-        "title": "Projects & Collaboration",
+        "title": "Projects & collaboration",
         "description": "Worked on multiple projects using Git/GitHub. Built React + PHP projects with custom APIs, gaining strong full-stack experience."
       },
       {
         "year": "2025",
-        "title": "Year Two University",
+        "title": "Second year at university",
         "description": "Advanced studies in software engineering. Building professional web solutions and expanding expertise in modern frontend architectures."
       }
     ],
     "experiences": [
       {
         "year": "2023",
-        "title": "Professional Internship – Chiala IT",
+        "title": "Professional internship",
+        "org": "Chiala IT",
         "description": "IT support and infrastructure maintenance. Managed documentation systems, performed hardware diagnostics, and resolved technical issues for operational continuity."
       },
       {
         "year": "2024",
-        "title": "Internship – PEFSCOM SARL",
+        "title": "Internship",
+        "org": "PEFSCOM SARL",
         "description": "Full-stack web development, desktop apps, database management, and networking. Strengthened technical versatility in a professional setting."
       },
       {
         "year": "2025",
-        "title": "Frontend Developer – MNLV Media",
+        "title": "Frontend Developer",
+        "org": "MNLV Media",
         "description": "Building a Web Radio Solution with live streaming, playlist management, and real-time audio delivery systems for broadcast media."
       }
     ]
   },
-  "skills": {
-    "label": "Skills",
-    "headline": "Systems, automations and",
-    "headlineHighlight": "deployment workflows",
-    "available": "AVAILABLE FOR PROJECTS",
-    "liveTag": "Live",
-    "categories": {
-      "development": "Development",
-      "architecture": "Architecture"
-    },
-    "groups": [
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk.",
+    "subtitle": "Have an idea, a problem, or a system that needs building? I'm open to freelance work, collaborations and technical consulting.",
+    "available": "Available for freelance & collaboration",
+    "emailLabel": "Email",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyAria": "Copy email address",
+    "whatsappCta": "Message me on WhatsApp",
+    "whatsappMessage": "Hi Brad, I want to discuss my project with you.",
+    "emailCta": "Send an email",
+    "elsewhere": "Elsewhere",
+    "localTime": "Douala",
+    "faqTitle": "Before we talk",
+    "faq": [
       {
-        "category": "Product & Web",
-        "items": [
-          { "name": "React", "level": "01" },
-          { "name": "Next.js", "level": "02" },
-          { "name": "JavaScript / TypeScript", "level": "03" },
-          { "name": "Tailwind / CSS", "level": "04" }
-        ]
+        "q": "What kind of projects do you take on?",
+        "a": "Web applications, internal tools, automation systems, AI integrations and mobile apps. I focus on projects that solve real operational problems for businesses."
       },
       {
-        "category": "Automation & Backend",
-        "items": [
-          { "name": "n8n", "level": "05" },
-          { "name": "Python", "level": "06" },
-          { "name": "FastAPI", "level": "07" },
-          { "name": "Node.js", "level": "08" }
-        ]
+        "q": "How long does a typical project take?",
+        "a": "It depends on scope. A landing page or simple tool takes 1–2 weeks. A full web application takes 4–8 weeks. I'll give you a clear timeline after understanding your needs."
       },
       {
-        "category": "Infrastructure",
-        "items": [
-          { "name": "VPS setup", "level": "09" },
-          { "name": "Linux & Nginx", "level": "10" },
-          { "name": "Docker", "level": "11" },
-          { "name": "SSL / domain config", "level": "12" }
-        ]
+        "q": "Do you work with clients outside Cameroon?",
+        "a": "Yes. I work remotely with clients worldwide. Communication happens via WhatsApp, email, or video calls depending on your preference."
       },
       {
-        "category": "DevOps & Delivery",
-        "items": [
-          { "name": "GitHub Actions", "level": "13" },
-          { "name": "CI / CD pipelines", "level": "14" },
-          { "name": "Monitoring & logs", "level": "15" },
-          { "name": "Deploy automation", "level": "16" }
-        ]
+        "q": "What technologies do you primarily use?",
+        "a": "React, Next.js, Node.js, Python, n8n for automation, and various databases. I choose the stack that best fits your project's needs, not the other way around."
       },
       {
-        "category": "AI Skills",
-        "items": [
-          { "name": "LLM integration", "level": "17" },
-          { "name": "Prompt engineering", "level": "18" },
-          { "name": "RAG pipelines", "level": "19" },
-          { "name": "AI chatbots", "level": "20" }
-        ]
-      },
-      {
-        "category": "Mobile Development",
-        "items": [
-          { "name": "React Native", "level": "21" },
-          { "name": "Expo", "level": "22" },
-          { "name": "PWA", "level": "23" },
-          { "name": "TODO: add mobile frameworks", "level": "24" }
-        ]
+        "q": "Can you work with an existing team or codebase?",
+        "a": "Absolutely. I can join your team as a contractor, take over an existing project, or build something new from scratch."
       }
     ]
   },
   "footer": {
-    "cta": {
-      "available": "Available for freelance & collaboration",
-      "title": "Let's build something",
-      "titleHighlight": "impactful",
-      "startProject": "Start a Project",
-      "scheduleCall": "Schedule a Call"
+    "designed": "Designed & built with intention, in Douala.",
+    "top": "Back to top",
+    "rights": "© {{year}} Brad Emery"
+  },
+  "case": {
+    "back": "All work",
+    "overview": "Overview",
+    "context": "Context",
+    "problem": "Problem",
+    "objectives": "Objectives",
+    "approach": "Technical approach",
+    "decisions": "Engineering decisions",
+    "implementation": "Implementation",
+    "challenges": "Challenges",
+    "results": "Results",
+    "features": "What it does",
+    "architecture": "Stack by layer",
+    "architectureNote": "Where each listed technology sits in the system.",
+    "layers": {
+      "interface": "Interface",
+      "services": "Services & logic",
+      "data": "Data"
     },
-    "brand": {
-      "name": "Brad Studio",
-      "description": "Fullstack developer crafting clean, responsive digital experiences."
+    "technologies": "Technologies",
+    "links": "Links",
+    "live": "Live project",
+    "source": "Source code",
+    "pendingTitle": "The full write-up is in progress.",
+    "pendingBody": "The problem, decisions, challenges and results for this project are still being documented. Ask me, and I'll walk you through it with a live demo.",
+    "ask": "Ask about this project",
+    "askMessage": "Hi Brad, I'd like to know more about {{title}}.",
+    "next": "Next project",
+    "notFound": "This project doesn't exist (yet).",
+    "notFoundCta": "Back to all work"
+  },
+  "notFound": {
+    "title": "Lost signal.",
+    "body": "This page doesn't exist. The rest of the studio does.",
+    "cta": "Back to the index"
+  },
+  "story": {
+    "yourProject": "Your project",
+    "start": "Start a project",
+    "nav": {
+      "skills": "Skills",
+      "home": "Brad Studio, back to the start"
     },
-    "explore": "Explore",
-    "connect": "Connect",
-    "designed": "Designed & built with",
-    "intention": "intention"
-  },
-  "language": {
-    "en": "EN",
-    "fr": "FR",
-    "switch": "Switch language"
-  },
-  "contact": {
-    "label": "Contact",
-    "number": "09",
-    "title": "Let's",
-    "titleHighlight": "talk",
-    "titleEnd": "about your project",
-    "subtitle": "Have an idea, a problem, or a system that needs building? I'm open to freelance work, collaborations, and technical consulting.",
-    "emailLabel": "Email",
-    "email": "emerybrad4@gmail.com",
-    "locationLabel": "Location",
-    "location": "Douala, Cameroon",
-    "whatsappLabel": "WhatsApp",
-    "whatsapp": "+237 671 810 319",
-    "whatsappCta": "Message me on WhatsApp",
-    "emailCta": "Send an email"
-  },
-  "faq": {
-    "label": "FAQ",
-    "title": "Common",
-    "titleHighlight": "questions",
-    "subtitle": "Quick answers before we start talking.",
-    "items": [
-      {
-        "question": "What kind of projects do you take on?",
-        "answer": "Web applications, internal tools, automation systems, AI integrations, and mobile apps. I focus on projects that solve real operational problems for businesses."
+    "hero": {
+      "lead": "Fullstack developer in Douala, Cameroon. I build web apps, real-time systems, automation and AI tools for founders and teams.",
+      "work": "See the work",
+      "hint": "Scroll to go through the lens",
+      "loading": "Building the port, {{n}}%"
+    },
+    "about": {
+      "line1": "I work from Douala, a port city on the Wouri river. Here, nothing counts until it ships.",
+      "line2": "So I design complete systems, from the interface to the server, and I stay until they are live."
+    },
+    "journey": {
+      "title": "Building since 2020"
+    },
+    "work": {
+      "title": "Selected work",
+      "open": "Open the case study",
+      "lines": {
+        "ticketflow": "A full waiting room, called one clear number at a time.",
+        "web-radio": "One studio on air, listeners everywhere else.",
+        "school-management": "Students, teachers, classes and schedules in one place.",
+        "online-exam": "Exams that are timed, graded and protected from cheating.",
+        "voice-agent": "Say it, and the computer does it.",
+        "ai-slides": "A document goes in, a presentation comes out.",
+        "vendeo": "A whole shop, run from one screen.",
+        "delivery-platform": "One system, under each agency's own name.",
+        "logis-dherguine": "Furnished stays in Yaoundé, booked online.",
+        "nems-service": "A printer's whole catalogue, one message from a quote.",
+        "neanx": "A software studio, explained in plain words.",
+        "byn-delivery": "From the shop to the customer's door, in Douala.",
+        "mangwa-service": "The price of shipping from China, before you ask.",
+        "eluvin": "Customer support on WhatsApp, answered by AI."
       },
-      {
-        "question": "How long does a typical project take?",
-        "answer": "It depends on scope. A landing page or simple tool takes 1–2 weeks. A full web application takes 4–8 weeks. I'll give you a clear timeline after understanding your needs."
-      },
-      {
-        "question": "Do you work with clients outside Cameroon?",
-        "answer": "Yes. I work remotely with clients worldwide. Communication happens via WhatsApp, email, or video calls depending on your preference."
-      },
-      {
-        "question": "What technologies do you primarily use?",
-        "answer": "React, Next.js, Node.js, Python, n8n for automation, and various databases. I choose the stack that best fits your project's needs, not the other way around."
-      },
-      {
-        "question": "Can you work with an existing team or codebase?",
-        "answer": "Absolutely. I can join your team as a contractor, take over an existing project, or build something new from scratch."
-      }
-    ]
-  },
-  "whatsapp": {
-    "label": "WhatsApp",
-    "ariaLabel": "Contact me on WhatsApp",
-    "message": "Hi Brad, I want to discuss my project with you."
+      "visit": "Visit the site",
+      "progress": "In development"
+    },
+    "index": {
+      "title": "Four more systems"
+    },
+    "stack": {
+      "title": "Six skills, one yard",
+      "used": "Used in"
+    },
+    "process": {
+      "title": "How your project gets built",
+      "step": "Step {{n}} of {{total}}"
+    },
+    "contact": {
+      "title": "Let's ship yours",
+      "body": "Tell me about the idea, the problem or the system you need. I take freelance work, collaborations and technical consulting, in English or French.",
+      "copy": "Copy the email address"
+    },
+    "case": {
+      "askTitle": "Want the full story?",
+      "askBody": "Ask me about the problem, the decisions and the result. I can walk you through the project on a call.",
+      "shot": "{{title}}, screen {{n}}"
+    },
+    "lost": {
+      "title": "There is no page at this address.",
+      "cta": "Go to the home page"
+    }
   }
 }

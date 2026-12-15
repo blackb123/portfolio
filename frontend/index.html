@@ -2,14 +2,75 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-      <link rel="stylesheet" href ="./node_modules/bootstrap/dist/css/bootstrap.min.css">
-      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Brad Emery · Fullstack Developer · Brad Studio</title>
+    <meta
+      name="description"
+      content="Brad Emery is a fullstack developer in Douala, Cameroon, building real products for founders and teams: web apps, real-time systems, automation and AI tools."
+    />
+    <meta name="author" content="Brad Emery" />
+    <meta name="theme-color" content="#d7d7d3" />
+    <link rel="canonical" href="https://bradstudio.onrender.com/" />
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Brad Studio — Fullstack Developer</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <link rel="preload" href="/world/portrait.webp" as="image" type="image/webp" crossorigin media="(min-width: 900px)" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Brad Studio" />
+    <meta property="og:title" content="Brad Emery · Fullstack Developer · Brad Studio" />
+    <meta
+      property="og:description"
+      content="Real products for founders and teams: web apps, real-time systems, automation and AI tools. Douala, Cameroon."
+    />
+    <meta property="og:url" content="https://bradstudio.onrender.com/" />
+    <meta property="og:image" content="https://bradstudio.onrender.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Brad Studio · Brad Emery, fullstack developer" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@BradEmery99" />
+    <meta name="twitter:creator" content="@BradEmery99" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Brad Emery",
+        "alternateName": "Brad Studio",
+        "jobTitle": "Fullstack Developer",
+        "url": "https://bradstudio.onrender.com/",
+        "image": "https://bradstudio.onrender.com/og.jpg",
+        "email": "mailto:emerybrad4@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Douala", "addressCountry": "CM" },
+        "knowsAbout": ["React", "Node.js", "Python", "FastAPI", "Automation", "n8n", "AI integration", "React Native"],
+        "sameAs": [
+          "https://github.com/brad-emery",
+          "https://www.linkedin.com/in/brad-emery-75692b1b4",
+          "https://twitter.com/BradEmery99",
+          "https://www.instagram.com/brad.emery99"
+        ]
+      }
+    </script>
+    <style>
+      /* Paint the paper colour before CSS loads: no white flash */
+      html { background: #d7d7d3; color: #14181a; }
+    </style>
   </head>
   <body>
+    <noscript>
+      <div style="padding:2rem;font-family:system-ui,sans-serif;max-width:40rem">
+        <h1>Brad Emery · Fullstack Developer</h1>
+        <p>Brad Studio · Douala, Cameroon. Web apps, real-time systems, automation and AI tools.</p>
+        <p>Email: <a href="mailto:emerybrad4@gmail.com">emerybrad4@gmail.com</a></p>
+      </div>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

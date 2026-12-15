@@ -1,0 +1,42 @@
+/* BRADSTUDIO. Photo-studio grey, ink, one vermilion. One family, two widths:
+   condensed for the name, expanded for the paint on the containers. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+:root {
+  --studio: #d7d7d3; /* the portrait's own backdrop */
+  --sheet: #f3f3f0;
+  --sheet-2: #e4e4df;
+  --ink: #14181a;
+  --ink-2: #4a5154;
+  --line: rgb(20 24 26 / 0.16);
+  --signal: #ff3d12;
+  --signal-press: #e8330b;
+  --signal-ink: #b92604; /* vermilion for small text on the sheet, 5.6:1 */
+
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  --t-statement: clamp(1.9rem, 1.2rem + 2.5vw, 3.7rem);
+  --t-title: clamp(1.7rem, 1.3rem + 1.4vw, 2.5rem);
+  --t-line: clamp(1.08rem, 1rem + 0.35vw, 1.25rem);
+  --t-body: 1rem;
+  --t-small: 0.875rem;
+
+  --edge: clamp(1rem, 2.6vw, 2.5rem);
+  --radius: 3px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --z-name: 0;
+  --z-stage: 1;
+  --z-copy: 2;
+  --z-foot: 3;
+  --z-nav: 5;
+  --z-skip: 9;
+}

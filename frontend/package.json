@@ -12,22 +12,16 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
-    "boostrap": "^2.0.0",
-    "bootstrap": "^5.3.8",
-    "framer-motion": "^12.23.12",
     "i18next": "^26.0.8",
     "i18next-browser-languagedetector": "^8.2.1",
-    "lucide-react": "^1.14.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-i18next": "^17.0.6",
     "react-router-dom": "^7.8.2",
-    "react-typed": "^2.0.12",
-    "swiper": "^12.1.4"
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
-    "@tailwindcss/vite": "^4.2.4",
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^5.0.0",
@@ -35,7 +29,6 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
-    "tailwindcss": "^4.2.4",
     "vite": "^7.1.2"
   }
 }
