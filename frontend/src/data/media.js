@@ -1,0 +1,22 @@
+// Official logos (devicon and simple-icons), keyed by the names used in data/stack.js
+export const toolIcons = {
+  React: ["react.svg"],
+  "Next.js": ["nextjs.svg"],
+  "JavaScript / TypeScript": ["typescript.svg"],
+  "Tailwind / CSS": ["tailwindcss.svg"],
+  Vite: ["vitejs.svg"],
+  "Framer Motion": ["framermotion.svg"],
+  "Node.js": ["nodejs.svg"],
+  Python: ["python.svg"],
+  FastAPI: ["fastapi.svg"],
+  PHP: ["php.svg"],
+  "PostgreSQL · Redis": ["postgresql.svg", "redis.svg"],
+  "MySQL · MongoDB · SQLite": ["mysql.svg", "mongodb.svg", "sqlite.svg"],
+  n8n: ["n8n.svg"],
+  "Linux & Nginx": ["linux.webp", "nginx.svg"],
+  Docker: ["docker.svg"],
+  "GitHub Actions": ["githubactions.svg"],
+  "React Native": ["react.svg"],
+  PWA: ["pwa.svg"],
+  "C# · WinForms": ["csharp.svg"],
+};

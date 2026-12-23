@@ -1,0 +1,249 @@
+/* Six small films in flat shapes. Every one is a loop of transforms, paused off screen. */
+.loop {
+  --e: cubic-bezier(0.7, 0, 0.2, 1);
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  overflow: clip;
+  border-radius: 6px;
+  background: #e9e9e5;
+  container-type: inline-size;
+  transition: background-color 250ms ease;
+}
+.loop * {
+  animation-play-state: paused;
+}
+.loop.is-playing * {
+  animation-play-state: running;
+}
+.loop u,
+.loop i {
+  display: block;
+  background: var(--ink);
+}
+
+.l-ticket {
+  width: 62cqw;
+}
+.l-ticket b {
+  display: block;
+  height: 21cqw;
+  overflow: clip;
+  font-size: 22cqw;
+  font-weight: 800;
+  line-height: 21cqw;
+  letter-spacing: -0.05em;
+  font-variant-numeric: tabular-nums;
+}
+.l-ticket i {
+  background: none;
+  font-style: normal;
+  height: 21cqw;
+}
+.l-ticket span {
+  display: block;
+  animation: ticket 8s var(--e) infinite;
+}
+.l-ticket u {
+  height: 3cqw;
+  margin-top: 4cqw;
+  background: var(--signal);
+  transform-origin: 0 50%;
+  animation: wait 2s linear infinite;
+}
+@keyframes ticket {
+  0%, 20% { transform: none; }
+  25%, 45% { transform: translateY(-21cqw); }
+  50%, 70% { transform: translateY(-42cqw); }
+  75%, 95% { transform: translateY(-63cqw); }
+  100% { transform: translateY(-84cqw); }
+}
+@keyframes wait {
+  from { transform: scaleX(0); }
+  80%, to { transform: none; }
+}
+
+.l-radio {
+  display: flex;
+  align-items: center;
+  gap: 2cqw;
+  height: 34cqw;
+}
+.l-radio i {
+  width: 3cqw;
+  height: 100%;
+  border-radius: 9px;
+  animation: voice 1.5s ease-in-out calc(var(--i) * -0.37s) infinite alternate;
+}
+.l-radio i:nth-child(7) {
+  background: var(--signal);
+}
+@keyframes voice {
+  0% { transform: scaleY(0.12); }
+  40% { transform: scaleY(0.8); }
+  70% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+
+.l-school {
+  display: grid;
+  grid-template-columns: repeat(7, 6cqw);
+  gap: 3cqw;
+}
+.l-school i {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  animation: present 5s var(--e) calc(var(--i) * 0.07s) infinite both;
+}
+.l-school .red {
+  background: var(--signal);
+}
+@keyframes present {
+  0% { transform: scale(0.28); }
+  12%, 72% { transform: none; }
+  84%, 100% { transform: scale(0.28); }
+}
+
+.l-exam {
+  display: flex;
+  align-items: center;
+  gap: 8cqw;
+}
+.l-exam svg {
+  width: 31cqw;
+  transform: rotate(-90deg);
+}
+.l-exam circle {
+  fill: none;
+  stroke: #cfd0cb;
+  stroke-width: 5;
+}
+.l-exam .run {
+  stroke: var(--signal);
+  stroke-dasharray: 1;
+  animation: clock 6s linear infinite;
+}
+.l-exam p {
+  display: flex;
+  align-items: center;
+  gap: 2.5cqw;
+  margin: 4cqw 0;
+}
+.l-exam i {
+  width: 5cqw;
+  height: 5cqw;
+  border-radius: 1cqw;
+  animation: answer 6s var(--e) calc(var(--i) * 1.4s) infinite both;
+}
+.l-exam u {
+  width: 20cqw;
+  height: 2.2cqw;
+}
+@keyframes clock {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1; }
+}
+@keyframes answer {
+  0%, 8% { transform: scale(0.3); }
+  16%, 50% { transform: none; }
+  58%, 100% { transform: scale(0.3); }
+}
+
+.l-voice {
+  position: relative;
+  width: 60cqw;
+  height: 38cqw;
+}
+.l-voice b,
+.l-voice span {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 14cqw;
+  height: 14cqw;
+  margin-top: -7cqw;
+  border-radius: 50%;
+  background: var(--signal);
+}
+.l-voice span {
+  opacity: 0;
+  animation: call 4s ease-out infinite;
+}
+.l-voice span + span {
+  animation-delay: 0.45s;
+}
+.l-voice div {
+  position: absolute;
+  right: 0;
+  top: 4cqw;
+  width: 34cqw;
+  height: 30cqw;
+  background: var(--ink);
+  border-radius: 1.2cqw;
+  transform-origin: 0 50%;
+  animation: open 4s var(--e) infinite both;
+}
+.l-voice u {
+  margin: 4cqw;
+  width: 14cqw;
+  height: 2.4cqw;
+  background: #e9e9e5;
+}
+@keyframes call {
+  0% { opacity: 0.45; transform: none; }
+  32%, 100% { opacity: 0; transform: scale(2.3); }
+}
+@keyframes open {
+  0%, 24% { transform: scale(0); }
+  40%, 84% { transform: none; }
+  96%, 100% { transform: scale(0); }
+}
+
+.l-slides {
+  position: relative;
+  width: 68cqw;
+  height: 38cqw;
+}
+.l-slides .doc {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto 0 0;
+  width: 27cqw;
+  padding: 4cqw;
+  background: #fff;
+}
+.l-slides .doc u {
+  height: 1.8cqw;
+  margin-bottom: 2.7cqw;
+}
+.l-slides .doc u:nth-child(3n) {
+  width: 60%;
+}
+.l-slides .slide {
+  position: absolute;
+  right: 0;
+  top: calc(var(--i) * 13.4cqw);
+  width: 33cqw;
+  height: 11.2cqw;
+  background: var(--ink);
+  animation: slide 5s var(--e) calc(var(--i) * 0.35s) infinite both;
+}
+.l-slides .slide:nth-child(3) {
+  background: var(--signal);
+}
+.l-slides .slide u {
+  width: 14cqw;
+  height: 2cqw;
+  margin: 3cqw;
+  background: #e9e9e5;
+}
+@keyframes slide {
+  0%, 10% { transform: translateX(-37cqw); }
+  28%, 78% { transform: none; }
+  94%, 100% { transform: translateX(-37cqw); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loop * {
+    animation: none !important;
+  }
+}

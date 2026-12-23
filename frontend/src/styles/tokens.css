@@ -1,5 +1,4 @@
-/* BRADSTUDIO. Photo-studio grey, ink, one vermilion. One family, two widths:
-   condensed for the name, expanded for the paint on the containers. */
+/* BRADSTUDIO. Paper, ink, one vermilion. One family of type. */
 
 @font-face {
   font-family: "Archivo";
@@ -10,7 +9,7 @@
 }
 
 :root {
-  --studio: #d7d7d3; /* the portrait's own backdrop */
+  --paper: #f5f5f3; /* the standard version */
   --sheet: #f3f3f0;
   --sheet-2: #e4e4df;
   --ink: #14181a;
@@ -33,8 +32,6 @@
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 
-  --z-name: 0;
-  --z-stage: 1;
   --z-copy: 2;
   --z-foot: 3;
   --z-nav: 5;

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "Brad Emery — Développeur Fullstack · Brad Studio",
-    "description": "Brad Emery est développeur fullstack à Douala, au Cameroun. Il crée de vrais produits pour les fondateurs et les équipes : applications web, systèmes temps réel, automatisation et outils IA."
+    "title": "Brad Emery — Ingénieur logiciel full stack · Brad Studio",
+    "description": "Brad Emery est ingénieur logiciel full stack à Douala, au Cameroun. Il crée de vrais produits pour les fondateurs et les équipes : applications web, systèmes temps réel, automatisation et outils IA."
   },
   "nav": {
-    "home": "Index",
+    "home": "Accueil",
     "about": "À propos",
     "work": "Projets",
     "stack": "Stack",
@@ -23,7 +23,7 @@
     "label": "Chargement de Brad Studio"
   },
   "hero": {
-    "role": "Développeur fullstack",
+    "role": "Ingénieur logiciel full stack",
     "studio": "studio",
     "location": "Douala, Cameroun",
     "available": "Disponible pour freelance & collaboration",
@@ -39,7 +39,7 @@
   "about": {
     "label": "À propos",
     "statement": "Je ne me contente pas de créer des interfaces — je conçois des *systèmes complets* qui font avancer vos opérations.",
-    "lead": "Développeur fullstack spécialisé dans les applications web évolutives, les systèmes d'automatisation et les outils propulsés par l'IA.",
+    "lead": "Ingénieur logiciel full stack spécialisé dans les applications web évolutives, les systèmes d'automatisation et les outils propulsés par l'IA.",
     "body": "Je conçois et construis des applications qui allient interfaces soignées et backends solides — des tableaux de bord en temps réel à l'automatisation de flux. Chaque projet est une occasion d'apprendre, de s'affiner et de livrer quelque chose d'utile.",
     "quote": "Je vise à continuer d'apprendre, de collaborer et de livrer des produits numériques qui connectent les gens à la technologie.",
     "photoAlt": "Brad Emery vu dans un miroir en arche, la main sous le menton, dans un salon de coiffure à Douala",
@@ -161,6 +161,19 @@
         "Vente en boutique, au comptoir",
         "Boutique en ligne installable comme une application",
         "Plusieurs boutiques pour un même propriétaire"
+      ]
+    },
+    "essen-ciels": {
+      "title": "Essen-Ciels",
+      "subtitle": "Site d'une agence de communication",
+      "category": "Site d'entreprise",
+      "role": "Ingénieur logiciel full stack",
+      "summary": "Le site d'Essen-Ciels, l'agence de Douala et Yaoundé où je travaille. Je l'ai construit en entier. Le visiteur trouve le bon service sur une roue, puis décrit son projet en trois étapes.",
+      "features": [
+        "Une roue de quatorze expertises",
+        "Demande de projet en trois étapes",
+        "Demandes de devis et de rendez-vous",
+        "Français et anglais"
       ]
     },
     "delivery-platform": {
@@ -586,27 +599,11 @@
     "cta": "Retour à l'index"
   },
   "story": {
-    "yourProject": "Votre projet",
-    "start": "Démarrer un projet",
     "nav": {
       "skills": "Compétences",
       "home": "Brad Studio, retour au début"
     },
-    "hero": {
-      "lead": "Développeur fullstack à Douala, au Cameroun. Je construis des applications web, des systèmes temps réel, des automatisations et des outils IA pour les fondateurs et leurs équipes.",
-      "work": "Voir les projets",
-      "hint": "Faites défiler pour traverser le verre",
-      "loading": "Construction du port, {{n}} %"
-    },
-    "about": {
-      "line1": "Je travaille à Douala, ville portuaire au bord du Wouri. Ici, rien ne compte tant que ce n'est pas livré.",
-      "line2": "Je conçois donc des systèmes complets, de l'interface au serveur, et je reste jusqu'à la mise en ligne."
-    },
-    "journey": {
-      "title": "Je construis depuis 2020"
-    },
     "work": {
-      "title": "Projets choisis",
       "open": "Ouvrir l'étude de cas",
       "lines": {
         "ticketflow": "Une salle d'attente pleine, appelée un numéro clair à la fois.",
@@ -622,26 +619,11 @@
         "neanx": "Un studio logiciel, expliqué simplement.",
         "byn-delivery": "De la boutique à la porte du client, à Douala.",
         "mangwa-service": "Le prix d'un envoi depuis la Chine, avant de demander.",
-        "eluvin": "Le support client sur WhatsApp, assuré par l'IA."
+        "eluvin": "Le support client sur WhatsApp, assuré par l'IA.",
+        "essen-ciels": "Quatorze expertises sur une seule roue."
       },
       "visit": "Voir le site",
       "progress": "En développement"
-    },
-    "index": {
-      "title": "Quatre autres systèmes"
-    },
-    "stack": {
-      "title": "Six compétences, un seul terminal",
-      "used": "Utilisé dans"
-    },
-    "process": {
-      "title": "Comment votre projet se construit",
-      "step": "Étape {{n}} sur {{total}}"
-    },
-    "contact": {
-      "title": "Livrons le vôtre",
-      "body": "Parlez-moi de l'idée, du problème ou du système dont vous avez besoin. Je prends des missions freelance, des collaborations et du conseil technique, en français ou en anglais.",
-      "copy": "Copier l'adresse e-mail"
     },
     "case": {
       "askTitle": "Envie de toute l'histoire ?",
@@ -652,5 +634,243 @@
       "title": "Il n'y a pas de page à cette adresse.",
       "cta": "Aller à l'accueil"
     }
+  },
+  "gate": {
+    "title": "Brad Emery, ingénieur logiciel full stack",
+    "ask": "Comment voulez-vous visiter ?",
+    "or": "vs",
+    "standard": {
+      "name": "Standard",
+      "who": "Pour les recruteurs et les visites rapides",
+      "text": "Projets, compétences, parcours et contact sur une page légère.",
+      "cta": "Ouvrir la version standard"
+    },
+    "immersive": {
+      "name": "Immersive",
+      "who": "Pour voir jusqu'où je peux pousser le web",
+      "text": "Mon histoire en code. Vous faites défiler, et le monde se construit.",
+      "cta": "Entrer dans la version 3D",
+      "note": "Idéal sur ordinateur"
+    }
+  },
+  "flat": {
+    "switch3d": "Version 3D",
+    "switch2d": "Version standard",
+    "switchShort3d": "3D",
+    "switchShort2d": "2D",
+    "hero": {
+      "lead": "Je construis des applications web, des logiciels métier et des automatisations pour les entreprises, de la première idée au produit en ligne.",
+      "facts": [
+        [
+          "2020",
+          "Je construis depuis"
+        ],
+        [
+          "19",
+          "Projets sur cette page"
+        ],
+        [
+          "FR / EN",
+          "Langues de travail"
+        ]
+      ],
+      "work": "Voir les projets",
+      "talk": "Me contacter"
+    },
+    "mess": {
+      "title": "Tout commence par un message",
+      "text": "Questions, réservations et paiements arrivent de partout. Tout le monde est occupé, et personne n'a la vue d'ensemble.",
+      "title2": "J'en fais un système",
+      "text2": "Une liste, un statut, un responsable. Cela marche pareil dans une boutique, une maison d'hôtes ou une société de livraison.",
+      "items": [
+        {
+          "msg": "Il vous reste du 42 ?",
+          "code": "Stock",
+          "who": "Boutique",
+          "state": "En stock"
+        },
+        {
+          "msg": "Deux nuits pour quatre ?",
+          "code": "Réservation",
+          "who": "Maison d'hôtes",
+          "state": "Confirmée"
+        },
+        {
+          "msg": "J'ai payé, c'est bien reçu ?",
+          "code": "Paiement",
+          "who": "Boutique",
+          "state": "Reçu"
+        },
+        {
+          "msg": "Combien pour 3 cartons ?",
+          "code": "Devis",
+          "who": "Fret",
+          "state": "Envoyé"
+        },
+        {
+          "msg": "Où est mon livreur ??",
+          "code": "Livraison",
+          "who": "Agence",
+          "state": "En route"
+        }
+      ]
+    },
+    "work": {
+      "title": "Projets récents"
+    },
+    "earlier": {
+      "title": "Six systèmes plus anciens",
+      "text": "Ce que fait chacun, en un petit mouvement.",
+      "more": "Et quatre outils plus petits"
+    },
+    "build": {
+      "title": "Comment ça se construit",
+      "yours": "Votre projet"
+    },
+    "skills": {
+      "title": "Mes outils",
+      "used": "Utilisés dans"
+    },
+    "path": {
+      "title": "Depuis 2020"
+    },
+    "now": {
+      "title": "Aujourd'hui, je travaille chez Essen-⁠Ciels",
+      "text": "Je suis ingénieur logiciel full stack chez Essen-Ciels Services Provider, une agence de Douala et Yaoundé : marketing, événementiel, web et finance. J'ai construit tout leur site, et j'y travaille maintenant sur d'autres applications.",
+      "link": "Voir essen-ciels.com"
+    },
+    "end": {
+      "title": "À vous de m'écrire",
+      "text": "Écrivez comme à un ami. Je réponds en français ou en anglais.",
+      "label": "Votre message",
+      "start": "Bonjour Brad, je voudrais parler de ",
+      "send": "Envoyer sur WhatsApp",
+      "mail": "Envoyer par e-mail",
+      "or": "Ou retrouvez-moi ici"
+    }
+  },
+  "hello": {
+    "loading": "Chargement, {{n}} %",
+    "hint": "Faites défiler pour écrire le code",
+    "failed": "La 3D n'est pas disponible sur cet appareil. Voici le texte.",
+    "again": "Revoir",
+    "hello": {
+      "title": "Bonjour, je suis Brad Emery.",
+      "text": "Ingénieur logiciel full stack. Ce visage est fait du code qui fait tourner cette page."
+    },
+    "empty": {
+      "title": "Chaque projet commence par un écran vide.",
+      "text": "Une ligne allume la lumière. La mienne est souvent une question : qu'est-ce qui doit marcher en premier ?"
+    },
+    "rules": {
+      "title": "Puis je lui donne des règles, et ça tient.",
+      "text": "Données, logique, interface. Dans cet ordre, le reste a une base solide."
+    },
+    "projects": {
+      "title": "Ensuite, je construis dessus.",
+      "text": "Une boutique, un site de réservation, un calculateur de fret, une application de livraison. Tous réels."
+    },
+    "error": {
+      "title": "Erreur",
+      "text": "Tout projet casse un jour. Ce qui compte, c'est la suite."
+    },
+    "found": {
+      "title": "Un seul caractère faux.",
+      "text": "Un signe moins. Le trouver, c'est la moitié du travail."
+    },
+    "nav": {
+      "work": "Projets",
+      "contact": "Contact"
+    },
+    "step": "Étape {{n}} sur 5",
+    "fix1": {
+      "title": "Comprendre le problème.",
+      "text": "Je cherche d'abord ce qui ne va vraiment pas, avant d'écrire une ligne de code."
+    },
+    "fix2": {
+      "title": "Concevoir la solution.",
+      "text": "Un plan clair des pièces, pour que chacun voie où va chacune."
+    },
+    "fix3": {
+      "title": "Construire proprement.",
+      "text": "De petites parties qui marchent, posées une par une."
+    },
+    "fix4": {
+      "title": "Tout tester.",
+      "text": "Chaque écran est vérifié avant que quelqu'un d'autre en dépende."
+    },
+    "fix5": {
+      "title": "Déployer, puis rester.",
+      "text": "La lumière revient, et je suis encore là après le lancement."
+    },
+    "y2020": {
+      "title": "Je commence par Python.",
+      "text": "De petits jeux avec Pygame. C'est là que j'apprends à programmer, et que j'y prends goût."
+    },
+    "y2021": {
+      "title": "Puis C# et Unity.",
+      "text": "D'autres jeux, une logique plus dure, et mes premiers pas en SQL."
+    },
+    "y2022": {
+      "title": "Les données deviennent sérieuses.",
+      "text": "Des projets Unity plus grands, et du SQL pour des applis qui vivent de leurs données."
+    },
+    "y2023": {
+      "title": "Première année d'université.",
+      "text": "PHP, MySQL, mes premières API et des applis de bureau en C#. Stage chez Chiala IT."
+    },
+    "y2024": {
+      "title": "Maintenant, c'est du full stack.",
+      "text": "React et PHP avec mes propres API, en équipe sur GitHub. Stage chez PEFSCOM SARL."
+    },
+    "y2025": {
+      "title": "MNLV Media.",
+      "text": "Développeur frontend de leur web radio, en parallèle de mes études de génie logiciel."
+    },
+    "y2026": {
+      "title": "Aujourd'hui, Essen-⁠Ciels.",
+      "text": "Ingénieur logiciel full stack dans une agence de Douala et Yaoundé. J'ai construit tout leur site, et je travaille sur d'autres applications."
+    },
+    "interface": {
+      "title": "Vous appuyez sur un bouton.",
+      "text": "Un visiteur ne devrait jamais avoir à penser à autre chose."
+    },
+    "server": {
+      "title": "Le serveur réfléchit.",
+      "text": "Qui êtes-vous ? Est-ce en stock ? Le paiement est-il passé ? Chaque question est vérifiée."
+    },
+    "database": {
+      "title": "La base de données retient.",
+      "text": "Une nouvelle ligne, écrite une fois, toujours là demain. Je construis les trois couches."
+    },
+    "front": {
+      "title": "Ce que les gens touchent.",
+      "text": "Des interfaces claires, rapides et agréables, sur le web et sur téléphone."
+    },
+    "back": {
+      "title": "Ce qui porte le tout.",
+      "text": "Des API, des services en temps réel et les bases de données derrière."
+    },
+    "ship": {
+      "title": "Ce qui le garde en marche.",
+      "text": "Automatisation, serveurs et pipelines qui gardent les produits en ligne."
+    },
+    "live": {
+      "title": "Puis c'est en ligne.",
+      "text": "Et je garde un œil dessus."
+    },
+    "idea": {
+      "title": "À vous.",
+      "text": "Dites-moi ce que vous voulez construire. Regardez l'écran pendant que vous écrivez."
+    },
+    "case": "Voir l'étude de cas",
+    "visit": "Visiter le site",
+    "ideaLabel": "Votre idée",
+    "ideaPlaceholder": "Une appli de réservation pour mon hôtel",
+    "ideaDefault": "votre idée",
+    "send": "Envoyer sur WhatsApp",
+    "message": "Bonjour Brad, je veux construire ceci : {{idea}}",
+    "plain": "Bonjour Brad, je veux vous parler de mon projet.",
+    "email": "Ou écrivez-moi par email"
   }
 }

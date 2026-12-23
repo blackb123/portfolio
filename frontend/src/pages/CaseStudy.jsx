@@ -5,8 +5,8 @@ import { getProject, layersFor, projects } from "../data/projects";
 import { identity, SITE_URL, whatsappHref } from "../data/site";
 import Foot from "../story/Foot";
 import Nav from "../story/Nav";
-import { useStage } from "../story/useStage";
 import { Arrow, Out } from "../story/ui";
+import { VIEWS } from "../data/view";
 import NotFound from "./NotFound";
 import "./case.css";
 
@@ -14,18 +14,16 @@ import "./case.css";
 const TEXT = ["context", "problem", "approach", "implementation", "results"];
 const LISTS = ["objectives", "decisions", "challenges"];
 
-export default function CaseStudy() {
+export default function CaseStudy({ view = "standard" }) {
   const { slug } = useParams();
   const { t, i18n } = useTranslation();
-  const { setMode } = useStage();
   const project = getProject(slug);
   const k = `projects.${slug}`;
   const title = project ? t(`${k}.title`) : "";
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
-    if (project) setMode("case", slug);
-  }, [slug, project, setMode]);
+  }, [slug]);
 
   useEffect(() => {
     if (!project) return undefined;
@@ -42,6 +40,7 @@ export default function CaseStudy() {
   const list = (f) => [].concat(t(`${k}.${f}`, { returnObjects: true }));
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   const links = Object.entries(project.links ?? {}).filter(([, v]) => v);
+  const picture = project.shots ? `/shots/${project.shots[0]}.webp` : null;
   const full = has("problem") && has("approach");
 
   return (
@@ -49,12 +48,13 @@ export default function CaseStudy() {
       <Nav />
       <main id="main" className="case">
         <header className="case__scene">
+          {picture && <img className="case__shot" src={picture} alt={t("story.case.shot", { title, n: 1 })} width="1600" height="1000" fetchPriority="high" />}
           <div className="case__intro">
-            <Link className="case__back" to="/#work">
+            <Link className="case__back" to={`${VIEWS[view]}#work`}>
               {t("case.back")}
             </Link>
             <h1>{title}</h1>
-            {project.progress && <p className="docket__tag">{t("story.work.progress")}</p>}
+            {project.progress && <p className="case__tag">{t("story.work.progress")}</p>}
             <p className="case__line">{t(`${k}.summary`)}</p>
             <dl className="facts">
               <Fact label={t("work.category")} value={t(`${k}.category`)} />
@@ -63,7 +63,7 @@ export default function CaseStudy() {
               <Fact label={t("work.stack")} value={project.tech.join(", ")} />
             </dl>
             {links.map(([id, href]) => (
-              <a key={id} className="more more--site" href={href} target="_blank" rel="noreferrer">
+              <a key={id} className="case__visit" href={href} target="_blank" rel="noreferrer">
                 {t(id === "live" ? "story.work.visit" : `case.${id}`)} <Out />
               </a>
             ))}

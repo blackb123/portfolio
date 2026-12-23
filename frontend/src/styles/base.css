@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 html {
-  background: var(--studio);
+  background: var(--paper);
   color: var(--ink);
   font: 400 var(--t-body) / 1.5 var(--font);
   -webkit-text-size-adjust: 100%;
@@ -70,15 +70,6 @@ img {
   outline: 3px solid var(--signal);
   outline-offset: 3px;
   border-radius: var(--radius);
-}
-
-.stage {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: var(--z-stage);
-  pointer-events: none;
 }
 
 .sr-only {

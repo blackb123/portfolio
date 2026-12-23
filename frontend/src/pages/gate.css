@@ -1,0 +1,227 @@
+@property --cut {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+.gate {
+  --cut: 50%;
+  --face: min(66svh, 60vw); /* portrait height */
+  --px: 0;
+  --py: 0;
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 34rem;
+  overflow: clip;
+  background: var(--paper);
+  transition: --cut 700ms var(--ease-out);
+}
+.gate[data-lean="standard"] {
+  --cut: 60%;
+}
+.gate[data-lean="immersive"] {
+  --cut: 40%;
+}
+.gate[data-going] {
+  transition: --cut 620ms cubic-bezier(0.7, 0, 0.2, 1);
+}
+.gate[data-going="standard"] {
+  --cut: 100%;
+}
+.gate[data-going="immersive"] {
+  --cut: 0%;
+}
+.gate__layer {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+}
+.gate__layer--deep {
+  clip-path: inset(0 0 0 var(--cut));
+  background: #000;
+  color: #f4f2ec;
+}
+/* the face sits exactly on the middle line, in both layers */
+.gate__face {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: var(--face);
+  width: calc(var(--face) * 1.4286);
+  max-width: none;
+  transform: translateX(-46.8%);
+}
+.gate__face--code {
+  translate: calc(var(--px) * -10px) calc(var(--py) * -6px);
+  transition: translate 500ms var(--ease-out);
+}
+.gate__block {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: calc(var(--face) * 0.98);
+  height: calc(var(--face) * 0.8);
+  transform: translateX(-50%);
+  background: var(--signal);
+}
+.gate__vs {
+  position: absolute;
+  left: 50%;
+  top: calc((100% - var(--face)) * 0.52);
+  transform: translate(-50%, -50%);
+  font-size: min(calc((100svh - var(--face)) * 0.62), 24vw);
+  font-weight: 800;
+  font-stretch: 62%;
+  line-height: 0.74;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.gate__brand,
+.gate__lang {
+  position: absolute;
+  z-index: 3;
+  top: clamp(0.75rem, 1.6vw, 1.5rem);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 44px;
+  font-weight: 700;
+}
+.gate__brand {
+  left: var(--edge);
+  font-stretch: 110%;
+  pointer-events: none;
+}
+.gate__brand svg {
+  width: 36px;
+  height: auto;
+}
+.gate__lang {
+  right: var(--edge);
+  color: #f4f2ec;
+}
+.gate[data-going] :is(.gate__brand, .gate__lang, .door) {
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.gate__doors {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.door {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 6rem var(--edge) clamp(1.5rem, 5vh, 3rem);
+  text-decoration: none;
+}
+.door > span {
+  max-width: min(17rem, 21vw);
+}
+.door--immersive {
+  align-items: flex-end;
+  text-align: right;
+  color: #f4f2ec;
+}
+.door > .door__name {
+  max-width: none;
+  font-size: clamp(2rem, 1rem + 2.9vw, 4rem);
+  font-weight: 800;
+  font-stretch: 105%;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+.door__who {
+  font-weight: 700;
+}
+.door > .door__cta {
+  max-width: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 52px;
+  margin-top: 0.6rem;
+  padding: 0 1.2rem;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: var(--radius);
+  font-weight: 650;
+  transition: transform 160ms var(--ease-out);
+}
+.door--immersive .door__cta {
+  background: #f4f2ec;
+  color: var(--ink);
+}
+.door:active .door__cta {
+  transform: scale(0.98);
+}
+.door:hover .arrow {
+  transform: translateX(4px);
+}
+.door:focus-visible {
+  outline-offset: -8px;
+}
+.door__note {
+  position: absolute;
+  bottom: clamp(0.3rem, 1.3vh, 0.9rem);
+  font-size: var(--t-small);
+}
+
+@media (max-aspect-ratio: 85/100) {
+  .gate {
+    --face: min(54svh, 118vw);
+  }
+  .gate__face,
+  .gate__block {
+    bottom: 13.5rem;
+  }
+  .gate__layer::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 13.6rem;
+    background: var(--paper);
+  }
+  .gate__layer--deep::after {
+    background: #000;
+  }
+  .gate__vs {
+    top: calc((100% - var(--face) - 13.5rem) * 0.56);
+    font-size: min(calc((100svh - var(--face) - 13.5rem) * 0.6), 40vw);
+  }
+  .door {
+    justify-content: flex-start;
+    padding: 0 1rem;
+    margin-top: calc(100svh - 12.5rem);
+  }
+  .door > span {
+    max-width: none;
+  }
+  .door > .door__name {
+    font-size: clamp(1.5rem, 7.4vw, 2.4rem);
+  }
+  .door__who {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    min-height: 2.7em;
+  }
+  .door__text,
+  .door__note,
+  .door__cta > span {
+    display: none;
+  }
+  .door > .door__cta {
+    margin-top: auto;
+    margin-bottom: 1.25rem;
+    padding: 0 1.4rem;
+  }
+  .gate[data-lean]:not([data-going]) {
+    --cut: 50%;
+  }
+}

@@ -1,19 +1,23 @@
-@import "./home.css";
-
 .case__scene {
   position: relative;
   z-index: var(--z-copy);
   min-height: 100svh;
   display: flex;
-  align-items: flex-end;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
   padding: 6rem var(--edge) clamp(1.5rem, 7vh, 4.5rem);
 }
 .case__intro {
-  width: min(29rem, 40vw);
-  padding: clamp(1.25rem, 1.9vw, 2rem);
+  flex: 0 0 min(27rem, 34vw);
   display: grid;
   gap: 1rem;
-  background: var(--sheet);
+}
+.case__shot {
+  flex: 1 1 0;
+  min-width: 0;
+  height: auto;
   border-radius: var(--radius);
 }
 .case__intro h1 {
@@ -33,6 +37,54 @@
 .case__line {
   font-size: var(--t-line);
   line-height: 1.4;
+}
+
+.facts {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+.facts > div {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--t-small);
+}
+.facts dt {
+  color: var(--ink-2);
+}
+.facts dd {
+  font-weight: 600;
+}
+.case__tag {
+  justify-self: start;
+  padding: 0.2rem 0.55rem;
+  background: var(--ink);
+  color: var(--sheet);
+  border-radius: var(--radius);
+  font-size: var(--t-small);
+  font-weight: 600;
+}
+.case__visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  margin-top: 0.2rem;
+  background: var(--signal);
+  color: var(--ink);
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+@media (hover: hover) {
+  .case__visit:hover {
+    background: var(--signal-press);
+  }
 }
 
 .case__sheet {
@@ -144,7 +196,7 @@
   justify-items: start;
   gap: 1.25rem;
   padding: 6rem var(--edge);
-  background: var(--studio);
+  background: var(--paper);
 }
 .lost h1 {
   font-size: var(--t-statement);
@@ -152,15 +204,14 @@
 
 @media (max-aspect-ratio: 85/100) {
   .case__scene {
-    padding-inline: 0.75rem;
-    padding-bottom: 0.75rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
   }
-  .case__intro {
+  .case__intro,
+  .case__shot {
+    flex: none;
     width: 100%;
-    max-width: 34rem;
-    margin-inline: auto;
-    padding: 1.1rem;
-    gap: 0.75rem;
   }
 }
 @media (max-width: 800px) {
@@ -169,5 +220,11 @@
   }
   .case__layers > div {
     grid-template-columns: 8.5rem 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .facts > div {
+    padding: 0.35rem 0;
+    font-size: 0.9375rem;
   }
 }

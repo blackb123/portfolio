@@ -1,9 +1,9 @@
 // Structured project data. Copy (title, summary, role, features, case-study fields) is in
 // the locale files under `projects.<slug>`, so every language shares this single source.
 //
-// kind:  "live"  real sites and products, shown as large murals (`shots` in public/shots)
-//        "box"   shown as a working miniature inside an open container
-//        "index" listed on the four painted containers
+// kind:  "live"  real sites and products, shown with real screenshots (`shots` in public/shots)
+//        "box"   older systems, each with its own small animation (src/flat/Loop.jsx)
+//        "index" smaller tools, listed by name
 // Optional case-study keys in the locales: context, problem, objectives[], approach,
 // decisions[], implementation, challenges[], results. Empty fields are not rendered.
 
@@ -11,16 +11,22 @@ export const projects = [
   {
     slug: "vendeo",
     kind: "live",
-    paint: "teal",
     year: "2026",
     shots: ["vendeo-1", "vendeo-2"],
     tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Redis", "Celery"],
     links: {},
   },
   {
+    slug: "essen-ciels",
+    kind: "live",
+    year: "2026",
+    shots: ["essen-web", "essen-ciels"],
+    tech: ["React", "Next.js"],
+    links: { live: "https://essen-ciels.com/" },
+  },
+  {
     slug: "delivery-platform",
     kind: "live",
-    paint: "graphite",
     year: "2026",
     progress: true,
     shots: ["delivery-1", "delivery-2"],
@@ -30,7 +36,6 @@ export const projects = [
   {
     slug: "logis-dherguine",
     kind: "live",
-    paint: "ochre",
     year: "2026",
     shots: ["logis-1", "logis-2"],
     tech: ["React", "TypeScript", "TanStack Start", "FastAPI", "PostgreSQL"],
@@ -39,7 +44,6 @@ export const projects = [
   {
     slug: "nems-service",
     kind: "live",
-    paint: "navy",
     year: "2026",
     shots: ["nems-2", "nems-1"],
     tech: ["React", "TypeScript", "FastAPI", "PostgreSQL"],
@@ -48,7 +52,6 @@ export const projects = [
   {
     slug: "neanx",
     kind: "live",
-    paint: "graphite",
     year: "2026",
     shots: ["neanx-1", "neanx-2"],
     tech: ["React", "TypeScript", "TanStack Start", "Tailwind CSS"],
@@ -57,7 +60,6 @@ export const projects = [
   {
     slug: "byn-delivery",
     kind: "live",
-    paint: "sage",
     year: "2026",
     shots: ["byn-1", "byn-2"],
     tech: ["HTML", "JavaScript", "GSAP"],
@@ -66,7 +68,6 @@ export const projects = [
   {
     slug: "mangwa-service",
     kind: "live",
-    paint: "oxblood",
     year: "2026",
     shots: ["mangwa-1", "mangwa-2"],
     tech: ["HTML", "JavaScript", "Tailwind CSS"],
@@ -75,7 +76,6 @@ export const projects = [
   {
     slug: "eluvin",
     kind: "live",
-    paint: "teal",
     year: "2026",
     shots: ["eluvin-1"],
     tech: ["React"],
@@ -135,6 +135,7 @@ const LAYER_OF = {
   React: "interface",
   TypeScript: "interface",
   "TanStack Start": "interface",
+  "Next.js": "interface",
   "Tailwind CSS": "interface",
   HTML: "interface",
   JavaScript: "interface",

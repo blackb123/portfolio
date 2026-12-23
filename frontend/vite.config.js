@@ -37,7 +37,11 @@ function staticRoutes() {
         fs.writeFileSync(path.join(dir, "index.html"), page);
       }
       fs.writeFileSync(path.join(out, "404.html"), html);
-      const urls = ["/", ...projects.map((p) => `/work/${p.slug}`)];
+      for (const view of ["standard", "immersive"]) {
+        fs.mkdirSync(path.join(out, view), { recursive: true });
+        fs.writeFileSync(path.join(out, view, "index.html"), html.replace(/(<link rel="canonical" href=")[^"]*/, `$1${SITE}/${view}`));
+      }
+      const urls = ["/", "/standard", "/immersive", ...projects.map((p) => `/work/${p.slug}`)];
       fs.writeFileSync(
         path.join(out, "sitemap.xml"),
         `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`,
